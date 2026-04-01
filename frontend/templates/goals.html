@@ -1,0 +1,222 @@
+{% extends "base.html" %}
+
+{% block title %}Goals{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Fitness Goals</h1>
+    <button class="btn btn-primary" onclick="showCreateGoal()">Create Goal</button>
+</div>
+
+<!-- Create Goal Modal -->
+<div class="modal" id="create-goal-modal" style="display:none">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Create New Goal</h2>
+            <button class="modal-close" onclick="hideCreateGoal()">&times;</button>
+        </div>
+        <form id="create-goal-form" onsubmit="createGoal(event)">
+            <div class="form-group">
+                <label for="goal-type">Goal Type</label>
+                <select id="goal-type" name="goal_type" required>
+                    <option value="steps">Steps</option>
+                    <option value="calories">Calories Burned</option>
+                    <option value="distance">Distance</option>
+                    <option value="workout_count">Workout Count</option>
+                    <option value="weight">Weight Target</option>
+                    <option value="active_minutes">Active Minutes</option>
+                    <option value="sleep_hours">Sleep Hours</option>
+                    <option value="custom">Custom</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="goal-title">Title</label>
+                <input type="text" id="goal-title" name="title" required placeholder="e.g., Walk 10K steps daily">
+            </div>
+            <div class="form-group">
+                <label for="goal-description">Description (optional)</label>
+                <textarea id="goal-description" name="description" rows="2" placeholder="Why this goal matters to you"></textarea>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="goal-target">Target Value</label>
+                    <input type="number" id="goal-target" name="target_value" required min="1" step="any">
+                </div>
+                <div class="form-group">
+                    <label for="goal-unit">Unit</label>
+                    <input type="text" id="goal-unit" name="unit" required placeholder="steps, kcal, km, kg, hours">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="goal-frequency">Frequency</label>
+                    <select id="goal-frequency" name="frequency">
+                        <option value="daily">Daily</option>
+                        <option value="weekly">Weekly</option>
+                        <option value="monthly">Monthly</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="goal-sport">Sport (optional)</label>
+                    <input type="text" id="goal-sport" name="sport" placeholder="e.g., basketball, swimming">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="goal-start">Start Date</label>
+                    <input type="date" id="goal-start" name="start_date">
+                </div>
+                <div class="form-group">
+                    <label for="goal-end">End Date (optional)</label>
+                    <input type="date" id="goal-end" name="end_date">
+                </div>
+            </div>
+            <div class="form-actions">
+                <button type="button" class="btn btn-outline" onclick="hideCreateGoal()">Cancel</button>
+                <button type="submit" class="btn btn-primary">Create Goal</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Active Goals -->
+<section class="goals-section">
+    <h2>Active Goals ({{ active_goals|length }})</h2>
+    {% if active_goals %}
+    <div class="goals-grid">
+        {% for goal in active_goals %}
+        <div class="goal-card" data-goal-id="{{ goal.id }}">
+            <div class="goal-header">
+                <h3>{{ goal.title }}</h3>
+                <span class="badge badge-{{ goal.goal_type.value }}">{{ goal.goal_type.value }}</span>
+            </div>
+            {% if goal.sport %}
+            <span class="goal-sport">{{ goal.sport }}</span>
+            {% endif %}
+            <div class="goal-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: {{ goal.progress_percent }}%"></div>
+                </div>
+                <div class="progress-info">
+                    <span>{{ goal.current_value }} / {{ goal.target_value }} {{ goal.unit }}</span>
+                    <span>{{ goal.progress_percent }}%</span>
+                </div>
+            </div>
+            <div class="goal-meta">
+                <span class="goal-streak" title="Current streak">{{ goal.streak_days }} day streak</span>
+                <span class="goal-frequency">{{ goal.frequency.value }}</span>
+            </div>
+            <div class="goal-actions">
+                <button class="btn btn-sm btn-outline" onclick="logProgress({{ goal.id }})">Log Progress</button>
+                <button class="btn btn-sm btn-danger" onclick="deleteGoal({{ goal.id }})">Delete</button>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">
+        <p>No active goals yet. Create one to start tracking your progress!</p>
+    </div>
+    {% endif %}
+</section>
+
+<!-- Completed Goals -->
+{% if completed_goals %}
+<section class="goals-section">
+    <h2>Completed Goals ({{ completed_goals|length }})</h2>
+    <div class="goals-grid">
+        {% for goal in completed_goals %}
+        <div class="goal-card goal-completed">
+            <div class="goal-header">
+                <h3>{{ goal.title }}</h3>
+                <span class="badge badge-completed">Completed</span>
+            </div>
+            <div class="goal-meta">
+                <span>Target: {{ goal.target_value }} {{ goal.unit }}</span>
+                <span>Best streak: {{ goal.best_streak }} days</span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script>
+function showCreateGoal() {
+    document.getElementById('create-goal-modal').style.display = 'flex';
+    document.getElementById('goal-start').value = new Date().toISOString().split('T')[0];
+}
+
+function hideCreateGoal() {
+    document.getElementById('create-goal-modal').style.display = 'none';
+}
+
+async function createGoal(e) {
+    e.preventDefault();
+    const form = e.target;
+    const data = {
+        goal_type: form.goal_type.value,
+        title: form.title.value,
+        description: form.description.value || null,
+        target_value: parseFloat(form.target_value.value),
+        unit: form.unit.value,
+        frequency: form.frequency.value,
+        sport: form.sport.value || null,
+        start_date: form.start_date.value || null,
+        end_date: form.end_date.value || null,
+    };
+
+    try {
+        const resp = await fetch('/api/goals', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify(data),
+        });
+        if (resp.ok) {
+            window.location.reload();
+        } else {
+            const err = await resp.json();
+            alert(err.detail || 'Failed to create goal');
+        }
+    } catch(e) {
+        alert('Error creating goal: ' + e.message);
+    }
+}
+
+async function logProgress(goalId) {
+    const value = prompt('Enter progress value:');
+    if (value === null) return;
+
+    try {
+        const resp = await fetch(`/api/goals/${goalId}/log`, {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({value: parseFloat(value)}),
+        });
+        if (resp.ok) {
+            window.location.reload();
+        } else {
+            const err = await resp.json();
+            alert(err.detail || 'Failed to log progress');
+        }
+    } catch(e) {
+        alert('Error: ' + e.message);
+    }
+}
+
+async function deleteGoal(goalId) {
+    if (!confirm('Are you sure you want to delete this goal?')) return;
+
+    try {
+        const resp = await fetch(`/api/goals/${goalId}`, {method: 'DELETE'});
+        if (resp.ok) {
+            window.location.reload();
+        }
+    } catch(e) {
+        alert('Error: ' + e.message);
+    }
+}
+</script>
+{% endblock %}

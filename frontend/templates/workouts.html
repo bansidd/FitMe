@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}Workouts{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Workout History</h1>
+</div>
+
+{% if workouts %}
+<div class="workouts-list">
+    {% for workout in workouts %}
+    <div class="workout-card">
+        <div class="workout-header">
+            <div class="workout-title">
+                <h3>{{ workout.sport | capitalize }} — {{ workout.workout_type | capitalize }}</h3>
+                <span class="workout-date">{{ workout.completed_at.strftime('%b %d, %Y') if workout.completed_at else '' }}</span>
+            </div>
+            <div class="workout-badges">
+                {% if workout.location %}
+                <span class="badge badge-location">{{ workout.location.value }}</span>
+                {% endif %}
+                {% if workout.equipment_level %}
+                <span class="badge badge-equipment">{{ workout.equipment_level.value | replace('_', ' ') }}</span>
+                {% endif %}
+                {% if workout.source %}
+                <span class="badge badge-source">{{ workout.source.value | replace('_', ' ') }}</span>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="workout-stats">
+            {% if workout.duration_minutes %}
+            <div class="workout-stat">
+                <span class="stat-label">Duration</span>
+                <span class="stat-value">{{ workout.duration_minutes }} min</span>
+            </div>
+            {% endif %}
+            {% if workout.calories_burned %}
+            <div class="workout-stat">
+                <span class="stat-label">Calories</span>
+                <span class="stat-value">{{ workout.calories_burned | int }} kcal</span>
+            </div>
+            {% endif %}
+        </div>
+
+        {% if workout.exercises %}
+        <div class="workout-exercises">
+            <h4>Exercises</h4>
+            <div class="exercise-list">
+                {% for ex in workout.exercises %}
+                <div class="exercise-item">
+                    <span class="exercise-name">{{ ex.name }}</span>
+                    {% if ex.sets_reps or ex.duration_seconds %}
+                    <span class="exercise-detail">
+                        {% if ex.sets_reps %}{{ ex.sets_reps }}{% endif %}
+                        {% if ex.duration_seconds %}{{ ex.duration_seconds }}s{% endif %}
+                    </span>
+                    {% endif %}
+                    {% if ex.equipment %}
+                    <span class="exercise-equipment">{{ ex.equipment }}</span>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+
+        {% if workout.notes %}
+        <div class="workout-notes">
+            <p>{{ workout.notes }}</p>
+        </div>
+        {% endif %}
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="empty-state">
+    <h3>No workouts yet</h3>
+    <p>Your workouts will appear here once you log them through the AI coach or manually.</p>
+    <a href="/chat" class="btn btn-primary">Ask the Coach for a Workout</a>
+</div>
+{% endif %}
+{% endblock %}

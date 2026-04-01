@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Welcome{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <div class="hero-content">
+        <h1>Your AI Fitness Coach</h1>
+        <p class="hero-subtitle">
+            Connect your Google Fit data, get personalized sport-specific workouts,
+            and let AI agents track your progress — all for free.
+        </p>
+
+        <div class="hero-features">
+            <div class="feature-card">
+                <div class="feature-icon">&#9829;</div>
+                <h3>Real Data</h3>
+                <p>Syncs with Google Fit — steps, heart rate, calories, sleep, and weight.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9917;</div>
+                <h3>Any Sport</h3>
+                <p>Sport-specific exercises for 20+ sports. Searches the web for any sport not in our database.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9881;</div>
+                <h3>Equipment Aware</h3>
+                <p>Exercises filtered by location (home/gym/outdoor) and equipment you actually have.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9733;</div>
+                <h3>AI Coach</h3>
+                <p>Chat with your personal AI coach. Get daily summaries and goal adjustments automatically.</p>
+            </div>
+        </div>
+
+        <div class="hero-cta">
+            <a href="/auth/google/login" class="btn btn-primary btn-lg">Connect Google Fit & Get Started</a>
+            <p class="hero-note">Free tier — uses Google Gemini Flash</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

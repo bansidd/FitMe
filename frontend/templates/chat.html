@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}AI Coach{% endblock %}
+
+{% block content %}
+<div class="chat-layout">
+    <!-- Sidebar: chat sessions -->
+    <div class="chat-sidebar">
+        <div class="sidebar-header">
+            <h3>Conversations</h3>
+            <div style="display:flex;gap:0.4rem;">
+                <button class="btn btn-sm btn-primary" onclick="newSession()">New</button>
+                <button class="btn btn-sm" onclick="clearAllSessions()" title="Delete all conversations" style="background:var(--danger);color:#fff;">Clear</button>
+            </div>
+        </div>
+        <div class="session-list" id="session-list">
+            <p class="text-muted">Loading sessions...</p>
+        </div>
+    </div>
+
+    <!-- Main chat area -->
+    <div class="chat-main">
+        <div class="chat-messages" id="chat-messages">
+            <div class="welcome-message">
+                <h2>Hi! I'm your FitMe Coach.</h2>
+                <p>Ask me anything about fitness, workouts, or your health data. For example:</p>
+                <div class="suggestion-chips">
+                    <button class="chip" onclick="sendSuggestion(this)">How many steps did I take today?</button>
+                    <button class="chip" onclick="sendSuggestion(this)">Give me a basketball warmup for home, no equipment</button>
+                    <button class="chip" onclick="sendSuggestion(this)">Create a weekly running plan for a beginner</button>
+                    <button class="chip" onclick="sendSuggestion(this)">Analyze my sleep trends</button>
+                    <button class="chip" onclick="sendSuggestion(this)">What outdoor exercises can I do for swimming?</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <form id="chat-form" onsubmit="sendMessage(event)">
+                <div class="input-row">
+                    <textarea
+                        id="chat-input"
+                        placeholder="Ask your AI fitness coach..."
+                        rows="1"
+                        onkeydown="handleKeyDown(event)"
+                        autofocus
+                    ></textarea>
+                    <button type="submit" class="btn btn-primary" id="send-btn">Send</button>
+                </div>
+            </form>
+            <div class="input-hints">
+                <span>Press Enter to send, Shift+Enter for new line</span>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/chat.js"></script>
+{% endblock %}

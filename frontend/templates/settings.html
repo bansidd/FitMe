@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+
+{% block title %}Settings{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Settings</h1>
+</div>
+
+<div class="settings-grid">
+    <!-- Google Fit Connection -->
+    <section class="settings-section">
+        <h2>Google Fit Connection</h2>
+        <div id="google-fit-status"
+             hx-get="/auth/status"
+             hx-trigger="load"
+             hx-swap="innerHTML">
+            <p class="text-muted">Checking connection status...</p>
+        </div>
+    </section>
+
+    <!-- Preferences -->
+    <section class="settings-section">
+        <h2>Preferences</h2>
+        <form id="preferences-form" onsubmit="savePreferences(event)">
+            <div class="form-group">
+                <label for="pref-sports">Your Sports (comma-separated)</label>
+                <input type="text" id="pref-sports" name="sports"
+                       value="{{ preferences.get('sports', []) | join(', ') if preferences else '' }}"
+                       placeholder="e.g., basketball, swimming, running">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="pref-fitness-level">Fitness Level</label>
+                    <select id="pref-fitness-level" name="fitness_level">
+                        <option value="beginner" {{ 'selected' if preferences and preferences.get('fitness_level') == 'beginner' else '' }}>Beginner</option>
+                        <option value="intermediate" {{ 'selected' if not preferences or preferences.get('fitness_level') == 'intermediate' else '' }}>Intermediate</option>
+                        <option value="advanced" {{ 'selected' if preferences and preferences.get('fitness_level') == 'advanced' else '' }}>Advanced</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="pref-location">Preferred Location</label>
+                    <select id="pref-location" name="preferred_location">
+                        <option value="any" {{ 'selected' if not preferences or preferences.get('preferred_location') == 'any' else '' }}>Any</option>
+                        <option value="home" {{ 'selected' if preferences and preferences.get('preferred_location') == 'home' else '' }}>Home</option>
+                        <option value="gym" {{ 'selected' if preferences and preferences.get('preferred_location') == 'gym' else '' }}>Gym</option>
+                        <option value="outdoor" {{ 'selected' if preferences and preferences.get('preferred_location') == 'outdoor' else '' }}>Outdoor</option>
+                        <option value="playground" {{ 'selected' if preferences and preferences.get('preferred_location') == 'playground' else '' }}>Playground</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="pref-equipment">Available Equipment (comma-separated)</label>
+                <input type="text" id="pref-equipment" name="available_equipment"
+                       value="{{ preferences.get('available_equipment', []) | join(', ') if preferences else '' }}"
+                       placeholder="e.g., dumbbells, resistance bands, pull-up bar">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="pref-step-goal">Daily Step Goal</label>
+                    <input type="number" id="pref-step-goal" name="daily_step_goal"
+                           value="{{ preferences.get('daily_step_goal', 10000) if preferences else 10000 }}"
+                           min="1000" step="500">
+                </div>
+                <div class="form-group">
+                    <label for="pref-units">Units</label>
+                    <select id="pref-units" name="units">
+                        <option value="metric" {{ 'selected' if not preferences or preferences.get('units') == 'metric' else '' }}>Metric (kg, km)</option>
+                        <option value="imperial" {{ 'selected' if preferences and preferences.get('units') == 'imperial' else '' }}>Imperial (lbs, mi)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Preferences</button>
+            </div>
+        </form>
+    </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Handle auth status response
+    document.body.addEventListener('htmx:afterRequest', function(evt) {
+        if (evt.detail.pathInfo.requestPath === '/auth/status') {
+            try {
+                const data = JSON.parse(evt.detail.xhr.responseText);
+                const container = document.getElementById('google-fit-status');
+                if (data.authenticated && data.user.google_fit_connected) {
+                    container.innerHTML = `
+                        <div class="status-connected">
+                            <span class="status-dot status-green"></span>
+                            <span>Connected as <strong>${data.user.email}</strong></span>
+                            ${data.user.token_valid ? '' : '<span class="text-warning"> (token expired — <a href="#" onclick="refreshToken()">refresh</a>)</span>'}
+                        </div>
+                    `;
+                } else {
+                    container.innerHTML = `
+                        <div class="status-disconnected">
+                            <span class="status-dot status-red"></span>
+                            <span>Not connected</span>
+                            <a href="/auth/google/login" class="btn btn-sm btn-primary">Connect Google Fit</a>
+                        </div>
+                    `;
+                }
+            } catch(e) {
+                console.error('Failed to parse auth status:', e);
+            }
+        }
+    });
+
+    async function refreshToken() {
+        try {
+            const resp = await fetch('/auth/google/refresh', {method: 'POST'});
+            if (resp.ok) {
+                window.location.reload();
+            } else {
+                alert('Token refresh failed. Please reconnect Google Fit.');
+            }
+        } catch(e) {
+            alert('Error: ' + e.message);
+        }
+    }
+
+    async function savePreferences(e) {
+        e.preventDefault();
+        // For now, just show confirmation. Full implementation needs a preferences API endpoint.
+        alert('Preferences saved! (Note: Preferences API endpoint needed for full implementation)');
+    }
+</script>
+{% endblock %}

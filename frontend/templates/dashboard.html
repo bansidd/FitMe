@@ -1,0 +1,205 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Dashboard</h1>
+    <div class="header-actions" style="display: flex; gap: 0.75rem; align-items: center;">
+        <button id="sync-btn" class="btn btn-primary btn-sm" onclick="syncNow()">Sync Now</button>
+        <select id="period-select" class="select" onchange="updateCharts()">
+            <option value="7">Last 7 days</option>
+            <option value="14">Last 14 days</option>
+            <option value="30">Last 30 days</option>
+        </select>
+    </div>
+</div>
+
+<!-- Summary Cards -->
+<div class="metric-cards" id="summary-cards"
+     hx-get="/api/dashboard/summary"
+     hx-trigger="load"
+     hx-target="#summary-cards"
+     hx-swap="none">
+    <div class="metric-card skeleton">
+        <div class="metric-label">Steps</div>
+        <div class="metric-value">—</div>
+    </div>
+    <div class="metric-card skeleton">
+        <div class="metric-label">Calories</div>
+        <div class="metric-value">—</div>
+    </div>
+    <div class="metric-card skeleton">
+        <div class="metric-label">Heart Rate</div>
+        <div class="metric-value">—</div>
+    </div>
+    <div class="metric-card skeleton">
+        <div class="metric-label">Sleep</div>
+        <div class="metric-value">—</div>
+    </div>
+</div>
+
+<!-- Quick Stats -->
+<div class="quick-stats">
+    <div class="stat-item">
+        <span class="stat-label">Active Goals</span>
+        <span class="stat-value">{{ active_goals_count }}</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-label">Workouts This Week</span>
+        <span class="stat-value">{{ weekly_workout_count }}</span>
+    </div>
+</div>
+
+<!-- Charts Grid -->
+<div class="charts-grid">
+    <div class="chart-container">
+        <h3>Steps</h3>
+        <canvas id="steps-chart"></canvas>
+    </div>
+    <div class="chart-container">
+        <h3>Calories</h3>
+        <canvas id="calories-chart"></canvas>
+    </div>
+    <div class="chart-container">
+        <h3>Heart Rate</h3>
+        <canvas id="heart-rate-chart"></canvas>
+    </div>
+    <div class="chart-container">
+        <h3>Sleep (hours)</h3>
+        <canvas id="sleep-chart"></canvas>
+    </div>
+</div>
+
+<!-- Weight Chart (full width) -->
+<div class="chart-container chart-wide">
+    <h3>Weight Trend</h3>
+    <canvas id="weight-chart"></canvas>
+</div>
+
+<!-- Trends -->
+<div class="trends-section" id="trends-section"
+     hx-get="/api/dashboard/trends"
+     hx-trigger="load"
+     hx-target="#trends-section"
+     hx-swap="none">
+    <h3>Weekly Trends</h3>
+    <p class="text-muted">Loading trends...</p>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/charts.js"></script>
+<script>
+    // Initialize charts on page load
+    document.addEventListener('DOMContentLoaded', function() {
+        updateCharts();
+    });
+
+    function updateCharts() {
+        const days = document.getElementById('period-select').value;
+        loadAllCharts(days);
+    }
+
+    // Handle HTMX summary response
+    document.body.addEventListener('htmx:afterRequest', function(evt) {
+        if (evt.detail.pathInfo.requestPath === '/api/dashboard/summary') {
+            try {
+                const data = JSON.parse(evt.detail.xhr.responseText);
+                renderSummaryCards(data);
+            } catch(e) {
+                console.error('Failed to parse summary:', e);
+            }
+        }
+        if (evt.detail.pathInfo.requestPath === '/api/dashboard/trends') {
+            try {
+                const data = JSON.parse(evt.detail.xhr.responseText);
+                renderTrends(data);
+            } catch(e) {
+                console.error('Failed to parse trends:', e);
+            }
+        }
+    });
+
+    function renderSummaryCards(data) {
+        const metrics = data.metrics || {};
+        const html = `
+            <div class="metric-card">
+                <div class="metric-label">Steps</div>
+                <div class="metric-value">${(metrics.steps || 0).toLocaleString()}</div>
+                <div class="metric-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: ${data.step_progress || 0}%"></div>
+                    </div>
+                    <span class="progress-text">${data.step_progress || 0}% of goal</span>
+                </div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-label">Calories</div>
+                <div class="metric-value">${(metrics.calories || 0).toLocaleString()} kcal</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-label">Heart Rate</div>
+                <div class="metric-value">${metrics.heart_rate ? metrics.heart_rate + ' bpm' : '—'}</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-label">Sleep</div>
+                <div class="metric-value">${metrics.sleep ? metrics.sleep.toFixed(1) + ' hrs' : '—'}</div>
+            </div>
+        `;
+        document.getElementById('summary-cards').innerHTML = html;
+    }
+
+    async function syncNow() {
+        const btn = document.getElementById('sync-btn');
+        const originalText = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = 'Syncing...';
+        btn.style.opacity = '0.7';
+
+        try {
+            const resp = await fetch('/api/dashboard/sync', { method: 'POST' });
+            const data = await resp.json();
+
+            if (resp.ok && data.status === 'success') {
+                btn.textContent = 'Synced!';
+                updateCharts();
+                htmx.trigger('#summary-cards', 'load');
+                htmx.trigger('#trends-section', 'load');
+                if (data.errors) console.warn('Some metrics failed:', data.errors);
+            } else {
+                btn.textContent = 'Sync Failed';
+                alert('Sync failed: ' + (data.message || 'Unknown error'));
+            }
+        } catch (e) {
+            btn.textContent = 'Sync Failed';
+            alert('Sync request failed. Check your connection.');
+        }
+
+        setTimeout(() => {
+            btn.disabled = false;
+            btn.textContent = originalText;
+            btn.style.opacity = '1';
+        }, 2000);
+    }
+
+    function renderTrends(data) {
+        const trends = data.trends || {};
+        let html = '<h3>Weekly Trends</h3><div class="trend-items">';
+        for (const [metric, info] of Object.entries(trends)) {
+            const arrow = info.direction === 'up' ? '&#9650;' : info.direction === 'down' ? '&#9660;' : '&#9644;';
+            const cls = info.direction === 'up' ? 'trend-up' : info.direction === 'down' ? 'trend-down' : 'trend-flat';
+            html += `
+                <div class="trend-item ${cls}">
+                    <span class="trend-metric">${metric.replace('_', ' ')}</span>
+                    <span class="trend-arrow">${arrow}</span>
+                    <span class="trend-change">${Math.abs(info.change_percent)}%</span>
+                    <span class="trend-avg">${info.this_week_avg.toLocaleString()}</span>
+                </div>
+            `;
+        }
+        html += '</div>';
+        document.getElementById('trends-section').innerHTML = html;
+    }
+</script>
+{% endblock %}

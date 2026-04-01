@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}FitMe{% endblock %} — AI Fitness Coach</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="/">FitMe</a>
+        </div>
+        <div class="nav-links">
+            {% if authenticated %}
+            <a href="/dashboard" class="nav-link {% if request.url.path == '/dashboard' %}active{% endif %}">Dashboard</a>
+            <a href="/chat" class="nav-link {% if request.url.path == '/chat' %}active{% endif %}">Coach</a>
+            <a href="/goals" class="nav-link {% if request.url.path == '/goals' %}active{% endif %}">Goals</a>
+            <a href="/workouts" class="nav-link {% if request.url.path == '/workouts' %}active{% endif %}">Workouts</a>
+            <a href="/settings" class="nav-link {% if request.url.path == '/settings' %}active{% endif %}">Settings</a>
+            {% endif %}
+        </div>
+        <div class="nav-user">
+            {% if authenticated %}
+            <span class="user-name">{{ user_name }}</span>
+            <form action="/auth/logout" method="post" style="display:inline">
+                <button type="submit" class="btn btn-sm btn-outline">Logout</button>
+            </form>
+            {% else %}
+            <a href="/auth/google/login" class="btn btn-primary btn-sm">Sign in with Google</a>
+            {% endif %}
+        </div>
+    </nav>
+
+    <!-- Flash messages -->
+    <div id="flash-messages"></div>
+
+    <!-- Main content -->
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>FitMe — AI Fitness Coach powered by LangChain & Google Fit</p>
+    </footer>
+
+    {% block scripts %}{% endblock %}
+</body>
+</html>

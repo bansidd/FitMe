@@ -1,0 +1,624 @@
+{
+  "basketball": {
+    "warmup": [
+      {"name": "High Knees", "description": "Run in place bringing knees to hip height, pumping arms. Builds coordination and raises heart rate.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["hip flexors", "quads", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "high knees warm up drill"},
+      {"name": "Lateral Shuffles", "description": "Stay low in athletic stance and shuffle side to side, mimicking defensive movement.", "duration_or_reps": "30 seconds each direction", "difficulty": "beginner", "target_muscles": ["glutes", "adductors", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "lateral shuffle basketball warmup"},
+      {"name": "Defensive Slides", "description": "Low athletic stance, slide feet laterally without crossing them. Keep hips low and chest up.", "duration_or_reps": "4 sets of 10 yards", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["gym", "outdoor", "playground"], "video_search_query": "basketball defensive slides drill"},
+      {"name": "Arm Circles", "description": "Extend arms and rotate in small circles, gradually increasing to large circles.", "duration_or_reps": "20 seconds each direction", "difficulty": "beginner", "target_muscles": ["shoulders", "rotator cuff"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "arm circles warmup"},
+      {"name": "Butt Kicks", "description": "Jog in place kicking heels up to glutes. Warms up hamstrings and quads.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["hamstrings", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "butt kicks warm up"},
+      {"name": "Walking Lunges", "description": "Step forward into a deep lunge, alternating legs with each step. Keep torso upright.", "duration_or_reps": "10 each leg", "difficulty": "beginner", "target_muscles": ["quads", "glutes", "hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "walking lunges warm up"},
+      {"name": "Leg Swings", "description": "Hold a wall for balance and swing one leg forward and back, then side to side.", "duration_or_reps": "10 each direction per leg", "difficulty": "beginner", "target_muscles": ["hip flexors", "hamstrings", "adductors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "leg swings dynamic stretch"}
+    ],
+    "flexibility": [
+      {"name": "Hip 90/90 Stretch", "description": "Sit with both legs bent at 90 degrees, front and back. Rotate hips to switch sides.", "duration_or_reps": "30 seconds each side", "difficulty": "intermediate", "target_muscles": ["hip flexors", "glutes", "external rotators"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "90 90 hip stretch basketball"},
+      {"name": "Seated Hamstring Stretch", "description": "Sit with one leg extended, reach toward toes keeping back straight.", "duration_or_reps": "30 seconds each leg", "difficulty": "beginner", "target_muscles": ["hamstrings", "lower back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "seated hamstring stretch"},
+      {"name": "Pigeon Pose", "description": "From plank, bring one knee forward and lower hips. Deep hip opener for jumping athletes.", "duration_or_reps": "45 seconds each side", "difficulty": "intermediate", "target_muscles": ["hip flexors", "glutes", "piriformis"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "pigeon pose stretch basketball"},
+      {"name": "Standing Quad Stretch", "description": "Stand on one foot, pull opposite heel to glute. Keep knees together.", "duration_or_reps": "30 seconds each leg", "difficulty": "beginner", "target_muscles": ["quads", "hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "standing quad stretch"},
+      {"name": "Calf Stretch on Step", "description": "Stand on a step with heels hanging off, lower heels below step level.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["calves", "achilles"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground"], "video_search_query": "calf stretch step"},
+      {"name": "Thoracic Spine Rotation", "description": "On hands and knees, place one hand behind head and rotate torso upward.", "duration_or_reps": "10 each side", "difficulty": "beginner", "target_muscles": ["thoracic spine", "obliques"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "thoracic spine rotation stretch"},
+      {"name": "Banded Shoulder Stretch", "description": "Hold resistance band overhead, pull apart and lower behind head for shoulder mobility.", "duration_or_reps": "10 reps", "difficulty": "intermediate", "target_muscles": ["shoulders", "lats", "chest"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym", "outdoor"], "video_search_query": "banded shoulder stretch mobility"}
+    ],
+    "strength": [
+      {"name": "Jump Squats", "description": "Squat down then explode upward, landing softly. Builds explosive power for rebounding.", "duration_or_reps": "3 sets of 10", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "jump squats basketball training"},
+      {"name": "Bulgarian Split Squats", "description": "Rear foot elevated on bench, lower into single-leg squat. Key for basketball single-leg power.", "duration_or_reps": "3 sets of 10 each leg", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground"], "video_search_query": "bulgarian split squat basketball"},
+      {"name": "Dumbbell Goblet Squats", "description": "Hold dumbbell at chest, squat deep with elbows tracking inside knees.", "duration_or_reps": "3 sets of 12", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "core"], "equipment_level": "standard", "equipment_needed": ["dumbbell"], "locations": ["home", "gym"], "video_search_query": "goblet squat dumbbell"},
+      {"name": "Lateral Band Walks", "description": "Place band around ankles, walk sideways maintaining tension. Strengthens hip abductors.", "duration_or_reps": "3 sets of 15 each direction", "difficulty": "beginner", "target_muscles": ["glutes", "hip abductors"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym", "outdoor"], "video_search_query": "lateral band walks basketball"},
+      {"name": "Push-Ups", "description": "Standard push-ups with full range of motion. Builds upper body for ball handling and defense.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["chest", "triceps", "shoulders", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "push ups proper form"},
+      {"name": "Box Jumps", "description": "Jump onto a sturdy elevated surface, step down. Builds vertical leap for basketball.", "duration_or_reps": "3 sets of 8", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "calves"], "equipment_level": "standard", "equipment_needed": ["plyo box or sturdy bench"], "locations": ["gym", "playground"], "video_search_query": "box jumps basketball vertical"},
+      {"name": "Plank to Push-Up", "description": "Start in forearm plank, press up to push-up position one arm at a time.", "duration_or_reps": "3 sets of 8 each arm", "difficulty": "intermediate", "target_muscles": ["core", "shoulders", "triceps"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "plank to push up"}
+    ],
+    "cooldown": [
+      {"name": "Child's Pose", "description": "Kneel and sit back on heels, extend arms forward on the floor. Deep breathing.", "duration_or_reps": "60 seconds", "difficulty": "beginner", "target_muscles": ["lower back", "shoulders", "hips"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "child pose stretch"},
+      {"name": "Supine Spinal Twist", "description": "Lie on back, cross one knee over body to opposite side. Look away from knee.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["lower back", "glutes", "obliques"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "supine spinal twist stretch"},
+      {"name": "Figure-4 Stretch", "description": "Lie on back, cross ankle over opposite knee, pull bottom leg toward chest.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["glutes", "piriformis", "hip rotators"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "figure 4 glute stretch"},
+      {"name": "Standing Forward Fold", "description": "Stand with feet hip-width, fold forward letting head and arms hang.", "duration_or_reps": "45 seconds", "difficulty": "beginner", "target_muscles": ["hamstrings", "lower back", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "standing forward fold stretch"},
+      {"name": "Foam Roller IT Band", "description": "Lie on side with foam roller under outer thigh, roll from hip to knee.", "duration_or_reps": "60 seconds each side", "difficulty": "beginner", "target_muscles": ["IT band", "quads", "glutes"], "equipment_level": "minimal", "equipment_needed": ["foam roller"], "locations": ["home", "gym"], "video_search_query": "foam roller IT band"}
+    ],
+    "cardio": [
+      {"name": "Suicide Sprints", "description": "Sprint to near line and back, mid-line and back, far line and back. Classic basketball conditioning.", "duration_or_reps": "5 rounds", "difficulty": "advanced", "target_muscles": ["quads", "hamstrings", "calves", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym"], "video_search_query": "suicide sprints basketball conditioning"},
+      {"name": "Mountain Climbers", "description": "In push-up position, drive knees to chest alternately at speed.", "duration_or_reps": "3 sets of 30 seconds", "difficulty": "intermediate", "target_muscles": ["core", "hip flexors", "shoulders", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "mountain climbers exercise"},
+      {"name": "Burpees", "description": "Squat down, kick feet back to plank, do push-up, jump feet to hands, jump up.", "duration_or_reps": "3 sets of 10", "difficulty": "intermediate", "target_muscles": ["full body", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "burpees proper form"},
+      {"name": "Jump Rope", "description": "Standard two-foot jump rope for footwork and conditioning.", "duration_or_reps": "3 sets of 2 minutes", "difficulty": "beginner", "target_muscles": ["calves", "forearms", "shoulders", "cardiovascular"], "equipment_level": "minimal", "equipment_needed": ["jump rope"], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "jump rope basketball footwork"},
+      {"name": "Shuttle Runs", "description": "Set two markers 10 yards apart. Sprint back and forth touching the line each time.", "duration_or_reps": "6 sets of 30 seconds", "difficulty": "intermediate", "target_muscles": ["quads", "hamstrings", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "shuttle runs conditioning drill"}
+    ],
+    "agility": [
+      {"name": "Ladder Drills - In and Out", "description": "Step both feet in and out of each ladder square rapidly.", "duration_or_reps": "4 sets", "difficulty": "intermediate", "target_muscles": ["calves", "ankles", "hip flexors"], "equipment_level": "minimal", "equipment_needed": ["agility ladder"], "locations": ["outdoor", "gym", "playground"], "video_search_query": "agility ladder in and out basketball"},
+      {"name": "T-Drill", "description": "Sprint forward, shuffle left, shuffle right, shuffle back to center, backpedal to start.", "duration_or_reps": "4 sets", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "t drill agility basketball"},
+      {"name": "Crossover Steps", "description": "Moving laterally, cross trailing foot over in front then behind. Improves court movement.", "duration_or_reps": "3 sets of 10 yards each direction", "difficulty": "intermediate", "target_muscles": ["hip flexors", "glutes", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "crossover steps basketball agility"},
+      {"name": "Reactive Cone Touches", "description": "Set 4 cones in a square. React to a call or visual cue to sprint and touch the correct cone.", "duration_or_reps": "3 sets of 10 reactions", "difficulty": "advanced", "target_muscles": ["quads", "calves", "reaction time"], "equipment_level": "minimal", "equipment_needed": ["cones"], "locations": ["outdoor", "gym", "playground"], "video_search_query": "reactive agility cone drill basketball"},
+      {"name": "Zigzag Sprint", "description": "Set cones in zigzag pattern, sprint cutting sharply at each cone.", "duration_or_reps": "4 sets", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "calves", "ankles"], "equipment_level": "minimal", "equipment_needed": ["cones"], "locations": ["outdoor", "gym", "playground"], "video_search_query": "zigzag sprint drill"}
+    ],
+    "injury_prevention": [
+      {"name": "Ankle Circles", "description": "Lift foot off ground and rotate ankle in full circles. Prevents ankle sprains.", "duration_or_reps": "15 each direction per ankle", "difficulty": "beginner", "target_muscles": ["ankles", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "ankle circles exercise basketball"},
+      {"name": "Single Leg Balance", "description": "Stand on one foot with eyes open then closed. Builds proprioception to prevent ankle injuries.", "duration_or_reps": "30 seconds each leg, eyes open then closed", "difficulty": "beginner", "target_muscles": ["ankles", "stabilizers", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "single leg balance proprioception"},
+      {"name": "Knee Valgus Prevention Squats", "description": "Squat with band above knees, push knees outward against band. Prevents ACL injuries.", "duration_or_reps": "3 sets of 12", "difficulty": "intermediate", "target_muscles": ["glutes", "VMO", "hip abductors"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "banded squat knee valgus prevention"},
+      {"name": "Nordic Hamstring Curl", "description": "Kneel with feet anchored, slowly lower torso forward using hamstring control.", "duration_or_reps": "3 sets of 5", "difficulty": "advanced", "target_muscles": ["hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "nordic hamstring curl basketball"}
+    ]
+  },
+  "soccer": {
+    "warmup": [
+      {"name": "Light Jog", "description": "Easy pace jog around the field to raise body temperature.", "duration_or_reps": "3 minutes", "difficulty": "beginner", "target_muscles": ["cardiovascular", "legs"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "soccer warm up jog"},
+      {"name": "Hip Circles", "description": "Stand on one leg, lift knee and rotate hip in large circles.", "duration_or_reps": "10 each direction per leg", "difficulty": "beginner", "target_muscles": ["hip flexors", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "outdoor", "gym", "playground"], "video_search_query": "hip circles dynamic stretch"},
+      {"name": "A-Skips", "description": "Skip forward driving knee high with each step, opposite arm swinging.", "duration_or_reps": "2 sets of 20 yards", "difficulty": "beginner", "target_muscles": ["hip flexors", "calves", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "a skip soccer warmup"},
+      {"name": "Carioca", "description": "Move laterally crossing feet over and behind in alternating pattern.", "duration_or_reps": "2 sets of 20 yards each direction", "difficulty": "intermediate", "target_muscles": ["hip rotators", "calves", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "carioca drill soccer"},
+      {"name": "Inchworms", "description": "Bend forward, walk hands to plank, walk feet to hands, stand up.", "duration_or_reps": "8 reps", "difficulty": "beginner", "target_muscles": ["hamstrings", "core", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "inchworm exercise warmup"},
+      {"name": "Dynamic Groin Stretch", "description": "Wide lateral lunge, shifting weight side to side to open up groin.", "duration_or_reps": "10 each side", "difficulty": "beginner", "target_muscles": ["adductors", "groin", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "outdoor", "gym", "playground"], "video_search_query": "dynamic groin stretch soccer"}
+    ],
+    "flexibility": [
+      {"name": "Butterfly Stretch", "description": "Sit with soles of feet together, press knees toward ground with elbows.", "duration_or_reps": "45 seconds", "difficulty": "beginner", "target_muscles": ["adductors", "groin", "hips"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "butterfly stretch soccer flexibility"},
+      {"name": "Kneeling Hip Flexor Stretch", "description": "Kneel on one knee, push hips forward to stretch front of hip.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["hip flexors", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "kneeling hip flexor stretch"},
+      {"name": "Adductor Stretch", "description": "Wide stance, shift weight to one side bending that knee, keep other leg straight.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["adductors", "groin"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "adductor stretch soccer"},
+      {"name": "Lying Hamstring Stretch with Band", "description": "Lie on back, loop band around foot, pull leg upward keeping knee straight.", "duration_or_reps": "30 seconds each leg", "difficulty": "beginner", "target_muscles": ["hamstrings"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "hamstring stretch band"},
+      {"name": "World's Greatest Stretch", "description": "Lunge forward, place both hands inside front foot, rotate torso opening chest upward.", "duration_or_reps": "5 each side", "difficulty": "intermediate", "target_muscles": ["hip flexors", "thoracic spine", "hamstrings", "groin"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "worlds greatest stretch"},
+      {"name": "Seated Straddle Stretch", "description": "Sit with legs spread wide, lean forward from hips reaching toward center.", "duration_or_reps": "45 seconds", "difficulty": "intermediate", "target_muscles": ["adductors", "hamstrings", "lower back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "seated straddle stretch"}
+    ],
+    "strength": [
+      {"name": "Single Leg Deadlift", "description": "Stand on one leg, hinge at hips reaching toward ground. Critical for kicking power.", "duration_or_reps": "3 sets of 10 each leg", "difficulty": "intermediate", "target_muscles": ["hamstrings", "glutes", "lower back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "single leg deadlift soccer"},
+      {"name": "Copenhagen Adductor Plank", "description": "Side plank with top foot on bench, bottom leg hanging. Strengthens groin to prevent injuries.", "duration_or_reps": "3 sets of 20 seconds each side", "difficulty": "advanced", "target_muscles": ["adductors", "groin", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground"], "video_search_query": "copenhagen adductor plank soccer"},
+      {"name": "Barbell Back Squat", "description": "Barbell on upper back, squat to parallel or below. Builds total leg strength for sprinting.", "duration_or_reps": "4 sets of 8", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "hamstrings", "core"], "equipment_level": "full_gym", "equipment_needed": ["barbell", "squat rack"], "locations": ["gym"], "video_search_query": "barbell back squat proper form"},
+      {"name": "Calf Raises", "description": "Stand on edge of step, raise up on toes then lower heels below step.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["calves", "achilles"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground"], "video_search_query": "calf raises step"},
+      {"name": "Plank Hold", "description": "Forearm plank position, keep body straight from head to heels.", "duration_or_reps": "3 sets of 45 seconds", "difficulty": "beginner", "target_muscles": ["core", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "plank hold proper form"},
+      {"name": "Kettlebell Swings", "description": "Hinge at hips, swing kettlebell between legs then thrust hips to swing to chest height.", "duration_or_reps": "3 sets of 15", "difficulty": "intermediate", "target_muscles": ["glutes", "hamstrings", "core", "shoulders"], "equipment_level": "standard", "equipment_needed": ["kettlebell"], "locations": ["home", "gym", "outdoor"], "video_search_query": "kettlebell swing form soccer"}
+    ],
+    "cooldown": [
+      {"name": "Lying Quad Stretch", "description": "Lie on side, grab top ankle and pull heel toward glute.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["quads", "hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "lying quad stretch"},
+      {"name": "Supine Hamstring Stretch", "description": "Lie on back, lift one leg straight up and gently pull toward you.", "duration_or_reps": "30 seconds each leg", "difficulty": "beginner", "target_muscles": ["hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "supine hamstring stretch"},
+      {"name": "Cat-Cow Stretch", "description": "On hands and knees, alternate arching and rounding the spine.", "duration_or_reps": "10 cycles", "difficulty": "beginner", "target_muscles": ["spine", "core", "back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "cat cow stretch"},
+      {"name": "Cross Body Shoulder Stretch", "description": "Pull one arm across chest with opposite hand, hold.", "duration_or_reps": "20 seconds each arm", "difficulty": "beginner", "target_muscles": ["posterior deltoid", "upper back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "cross body shoulder stretch"},
+      {"name": "Deep Breathing Cool Down", "description": "Lie on back, practice 4-count inhale, 4-count hold, 6-count exhale.", "duration_or_reps": "2 minutes", "difficulty": "beginner", "target_muscles": ["diaphragm", "nervous system"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "deep breathing cool down exercise"}
+    ],
+    "cardio": [
+      {"name": "Interval Sprints", "description": "Sprint 50 yards at max effort, jog back. Mimics soccer game intensity.", "duration_or_reps": "8 sets", "difficulty": "advanced", "target_muscles": ["quads", "hamstrings", "calves", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "playground"], "video_search_query": "interval sprints soccer conditioning"},
+      {"name": "Fartlek Running", "description": "Alternate between jogging, striding, and sprinting at random intervals.", "duration_or_reps": "15 minutes", "difficulty": "intermediate", "target_muscles": ["cardiovascular", "legs"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "playground"], "video_search_query": "fartlek training soccer"},
+      {"name": "Squat Jumps", "description": "Bodyweight squat followed by maximal vertical jump. Repeat continuously.", "duration_or_reps": "3 sets of 12", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "squat jumps exercise"},
+      {"name": "High Intensity Bike Intervals", "description": "30 seconds max effort, 30 seconds easy pedaling on stationary bike.", "duration_or_reps": "10 rounds", "difficulty": "advanced", "target_muscles": ["quads", "cardiovascular"], "equipment_level": "full_gym", "equipment_needed": ["stationary bike"], "locations": ["gym"], "video_search_query": "HIIT bike intervals"},
+      {"name": "Stair Runs", "description": "Sprint up stairs, walk back down. Builds explosive power and endurance.", "duration_or_reps": "8 sets", "difficulty": "intermediate", "target_muscles": ["quads", "calves", "glutes", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "playground", "home"], "video_search_query": "stair runs conditioning"}
+    ],
+    "agility": [
+      {"name": "5-10-5 Pro Agility Shuttle", "description": "Start center, sprint 5 yards right, 10 yards left, 5 yards back to center.", "duration_or_reps": "5 sets", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "5 10 5 pro agility shuttle"},
+      {"name": "Cone Weave Sprint", "description": "Set 6 cones in a line, weave through at top speed.", "duration_or_reps": "4 sets", "difficulty": "intermediate", "target_muscles": ["quads", "ankles", "hip flexors"], "equipment_level": "minimal", "equipment_needed": ["cones"], "locations": ["outdoor", "playground"], "video_search_query": "cone weave agility soccer"},
+      {"name": "Box Drill", "description": "Set 4 cones in a square. Sprint forward, shuffle right, backpedal, shuffle left.", "duration_or_reps": "4 sets each direction", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "calves", "hip abductors"], "equipment_level": "minimal", "equipment_needed": ["cones"], "locations": ["outdoor", "playground"], "video_search_query": "box drill agility soccer"},
+      {"name": "Quick Feet Taps", "description": "Stand facing a low step, alternate tapping feet on top as fast as possible.", "duration_or_reps": "3 sets of 20 seconds", "difficulty": "beginner", "target_muscles": ["calves", "ankles", "hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "quick feet taps agility"},
+      {"name": "Illinois Agility Test", "description": "Sprint, weave through cones, turn around markers in an L-shape course.", "duration_or_reps": "3 sets", "difficulty": "advanced", "target_muscles": ["full body", "agility"], "equipment_level": "minimal", "equipment_needed": ["cones"], "locations": ["outdoor", "playground"], "video_search_query": "illinois agility test soccer"}
+    ],
+    "injury_prevention": [
+      {"name": "FIFA 11+ Warm Up", "description": "Structured FIFA injury prevention protocol: running, strength, plyometrics, and balance.", "duration_or_reps": "20 minutes", "difficulty": "intermediate", "target_muscles": ["full body"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "FIFA 11+ warm up program"},
+      {"name": "Nordic Hamstring Curl", "description": "Kneel with feet anchored, slowly lower torso forward using hamstring control.", "duration_or_reps": "3 sets of 5", "difficulty": "advanced", "target_muscles": ["hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "nordic hamstring curl soccer"},
+      {"name": "Banded Clamshells", "description": "Lie on side with band around knees, open top knee against resistance.", "duration_or_reps": "3 sets of 15 each side", "difficulty": "beginner", "target_muscles": ["hip abductors", "glutes"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "banded clamshells hip stability"},
+      {"name": "Single Leg Balance on Unstable Surface", "description": "Stand on one foot on a pillow or balance pad. Builds ankle proprioception.", "duration_or_reps": "30 seconds each leg", "difficulty": "intermediate", "target_muscles": ["ankles", "stabilizers", "core"], "equipment_level": "minimal", "equipment_needed": ["balance pad or pillow"], "locations": ["home", "gym"], "video_search_query": "single leg balance pad soccer"}
+    ]
+  },
+  "tennis": {
+    "warmup": [
+      {"name": "Arm Circles to Shoulder Warm Up", "description": "Small to large arm circles, forward and backward, warming rotator cuff.", "duration_or_reps": "20 seconds each direction", "difficulty": "beginner", "target_muscles": ["shoulders", "rotator cuff"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "arm circles shoulder warmup tennis"},
+      {"name": "Side Shuffles with Arm Swings", "description": "Shuffle laterally swinging arms across body. Mimics court movement.", "duration_or_reps": "30 seconds each direction", "difficulty": "beginner", "target_muscles": ["shoulders", "quads", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "side shuffle arm swings tennis warmup"},
+      {"name": "Wrist Circles", "description": "Rotate wrists in circles both directions. Essential for racket sports.", "duration_or_reps": "15 each direction", "difficulty": "beginner", "target_muscles": ["wrists", "forearms"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "wrist circles warmup tennis"},
+      {"name": "Trunk Rotations", "description": "Stand with feet shoulder-width, rotate torso left and right with arms following.", "duration_or_reps": "15 each side", "difficulty": "beginner", "target_muscles": ["obliques", "core", "back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "trunk rotations warmup"},
+      {"name": "Split Step Jumps", "description": "Small continuous jumps landing on balls of feet. Mimics the tennis split step.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["calves", "ankles", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "split step jumps tennis"}
+    ],
+    "flexibility": [
+      {"name": "Shoulder Sleeper Stretch", "description": "Lie on side with arm at 90 degrees, push hand toward floor with other hand.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["posterior shoulder", "rotator cuff"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "sleeper stretch shoulder tennis"},
+      {"name": "Forearm Flexor Stretch", "description": "Extend arm with palm up, pull fingers back with other hand.", "duration_or_reps": "20 seconds each arm", "difficulty": "beginner", "target_muscles": ["forearms", "wrists"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "forearm flexor stretch tennis elbow prevention"},
+      {"name": "Standing Chest Opener", "description": "Clasp hands behind back, lift arms and open chest.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["chest", "anterior shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "chest opener stretch tennis"},
+      {"name": "Open Book Thoracic Rotation", "description": "Lie on side, knees stacked, rotate top arm open like a book.", "duration_or_reps": "10 each side", "difficulty": "intermediate", "target_muscles": ["thoracic spine", "obliques", "chest"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "open book thoracic rotation"},
+      {"name": "Wrist Extensor Stretch", "description": "Extend arm palm down, pull hand down with other hand.", "duration_or_reps": "20 seconds each", "difficulty": "beginner", "target_muscles": ["forearm extensors", "wrists"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "wrist extensor stretch tennis"}
+    ],
+    "strength": [
+      {"name": "External Rotation with Band", "description": "Elbow at side, rotate forearm outward against band resistance.", "duration_or_reps": "3 sets of 15 each arm", "difficulty": "beginner", "target_muscles": ["rotator cuff", "posterior shoulder"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "external rotation band tennis shoulder"},
+      {"name": "Medicine Ball Rotational Throw", "description": "Stand sideways to wall, rotate and throw med ball mimicking forehand.", "duration_or_reps": "3 sets of 10 each side", "difficulty": "intermediate", "target_muscles": ["core", "obliques", "shoulders"], "equipment_level": "standard", "equipment_needed": ["medicine ball"], "locations": ["gym", "outdoor"], "video_search_query": "medicine ball rotational throw tennis"},
+      {"name": "Wrist Curls", "description": "Sit with forearm on thigh, curl light dumbbell up and down.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["forearms", "wrist flexors"], "equipment_level": "standard", "equipment_needed": ["dumbbell"], "locations": ["home", "gym"], "video_search_query": "wrist curls forearm strength tennis"},
+      {"name": "Lateral Lunge", "description": "Step wide to the side, bend stepping knee, keep other leg straight.", "duration_or_reps": "3 sets of 10 each side", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "adductors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "lateral lunge tennis footwork"},
+      {"name": "Push-Up with Rotation", "description": "Do a push-up, at top rotate to side plank with arm raised. Alternate sides.", "duration_or_reps": "3 sets of 8 each side", "difficulty": "intermediate", "target_muscles": ["chest", "core", "obliques", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "push up rotation tennis"}
+    ],
+    "cooldown": [
+      {"name": "Cross Body Arm Stretch", "description": "Pull arm across body at shoulder height with opposite hand.", "duration_or_reps": "20 seconds each arm", "difficulty": "beginner", "target_muscles": ["shoulders", "upper back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "cross body arm stretch"},
+      {"name": "Tricep Overhead Stretch", "description": "Reach arm behind head, pull elbow with opposite hand.", "duration_or_reps": "20 seconds each arm", "difficulty": "beginner", "target_muscles": ["triceps", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "overhead tricep stretch"},
+      {"name": "Neck Stretches", "description": "Gently tilt head to each side, hold. Then chin to chest.", "duration_or_reps": "15 seconds each direction", "difficulty": "beginner", "target_muscles": ["neck", "trapezius"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "neck stretches cooldown"},
+      {"name": "Doorway Chest Stretch", "description": "Place forearm on doorframe, lean through to open chest.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["chest", "anterior shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home"], "video_search_query": "doorway chest stretch"}
+    ],
+    "cardio": [
+      {"name": "Shadow Tennis Footwork", "description": "Mimic tennis movement patterns without ball — split steps, lunges, recovery.", "duration_or_reps": "3 sets of 2 minutes", "difficulty": "intermediate", "target_muscles": ["legs", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "shadow tennis footwork drill"},
+      {"name": "Skipping", "description": "Skip with high knees, pumping arms. Builds coordination and cardio.", "duration_or_reps": "3 sets of 1 minute", "difficulty": "beginner", "target_muscles": ["calves", "quads", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "skipping exercise cardio"},
+      {"name": "Lateral Bounds", "description": "Jump side to side landing on one foot, hold balance briefly.", "duration_or_reps": "3 sets of 10 each side", "difficulty": "intermediate", "target_muscles": ["glutes", "quads", "ankles"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "lateral bounds tennis"}
+    ],
+    "agility": [
+      {"name": "Spider Drill", "description": "From center baseline, sprint to touch 5 corners of half-court then return to center.", "duration_or_reps": "3 sets", "difficulty": "advanced", "target_muscles": ["legs", "agility", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym"], "video_search_query": "spider drill tennis agility"},
+      {"name": "Fan Drill", "description": "Place 5 balls in fan shape from baseline. Sprint, pick up, return each.", "duration_or_reps": "3 sets", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "core"], "equipment_level": "minimal", "equipment_needed": ["tennis balls or cones"], "locations": ["outdoor", "gym"], "video_search_query": "fan drill tennis"},
+      {"name": "Reaction Ball Catches", "description": "Bounce a reaction ball (irregular bounce), catch after the bounce.", "duration_or_reps": "3 sets of 1 minute", "difficulty": "intermediate", "target_muscles": ["hand-eye coordination", "agility"], "equipment_level": "minimal", "equipment_needed": ["reaction ball"], "locations": ["home", "outdoor", "gym"], "video_search_query": "reaction ball drill tennis"}
+    ],
+    "injury_prevention": [
+      {"name": "Eccentric Wrist Extensions", "description": "Hold light weight palm down, slowly lower wrist. Prevents tennis elbow.", "duration_or_reps": "3 sets of 15 each arm", "difficulty": "beginner", "target_muscles": ["forearm extensors"], "equipment_level": "standard", "equipment_needed": ["light dumbbell"], "locations": ["home", "gym"], "video_search_query": "eccentric wrist extension tennis elbow"},
+      {"name": "Scapular Push-Ups", "description": "In plank position, squeeze shoulder blades together then push apart. Stabilizes shoulder.", "duration_or_reps": "3 sets of 12", "difficulty": "beginner", "target_muscles": ["serratus anterior", "scapular stabilizers"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "scapular push ups shoulder stability"},
+      {"name": "Banded Internal/External Rotation", "description": "Rotate shoulder in and out against band at 90 degrees. Full rotator cuff work.", "duration_or_reps": "2 sets of 15 each direction per arm", "difficulty": "beginner", "target_muscles": ["rotator cuff"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "banded shoulder rotation tennis"},
+      {"name": "Forearm Pronation/Supination", "description": "Hold hammer or weighted stick, rotate forearm palm up then palm down.", "duration_or_reps": "3 sets of 15 each arm", "difficulty": "beginner", "target_muscles": ["forearms", "wrists"], "equipment_level": "minimal", "equipment_needed": ["hammer or weighted stick"], "locations": ["home", "gym"], "video_search_query": "forearm pronation supination exercise"}
+    ]
+  },
+  "swimming": {
+    "warmup": [
+      {"name": "Arm Swings Forward and Back", "description": "Swing both arms in large circles mimicking freestyle stroke.", "duration_or_reps": "20 each direction", "difficulty": "beginner", "target_muscles": ["shoulders", "chest", "upper back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "arm swings warmup swimming"},
+      {"name": "Shoulder Pass-Throughs", "description": "Hold towel or band wide, pass it over head from front to back.", "duration_or_reps": "10 reps", "difficulty": "beginner", "target_muscles": ["shoulders", "chest", "lats"], "equipment_level": "minimal", "equipment_needed": ["towel or resistance band"], "locations": ["home", "gym", "outdoor"], "video_search_query": "shoulder pass through stretch swimming"},
+      {"name": "Ankle Rotations", "description": "Rotate ankles in circles — critical for kick efficiency.", "duration_or_reps": "15 each direction per ankle", "difficulty": "beginner", "target_muscles": ["ankles", "shins"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "ankle rotations swimming warmup"},
+      {"name": "Torso Twists", "description": "Stand with hands on hips, rotate upper body left and right.", "duration_or_reps": "15 each side", "difficulty": "beginner", "target_muscles": ["obliques", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "torso twist warmup swimming"}
+    ],
+    "flexibility": [
+      {"name": "Shoulder Streamline Stretch", "description": "Arms overhead, one hand grabs opposite wrist, stretch upward and to side.", "duration_or_reps": "20 seconds each side", "difficulty": "beginner", "target_muscles": ["lats", "shoulders", "obliques"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "streamline stretch swimming"},
+      {"name": "Ankle Dorsiflexion Stretch", "description": "Kneel sitting on heels, lean back to stretch front of ankles. Key for kicking.", "duration_or_reps": "30 seconds", "difficulty": "intermediate", "target_muscles": ["ankles", "shins", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "ankle stretch swimming kick flexibility"},
+      {"name": "Lat Stretch on Wall", "description": "Stand arm's length from wall, place both hands on wall and push hips back.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["lats", "shoulders", "thoracic spine"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "lat stretch wall swimming"},
+      {"name": "Chest Stretch on Doorframe", "description": "Place forearm on doorframe at 90 degrees, lean through opening.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["chest", "anterior shoulder"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home"], "video_search_query": "chest doorframe stretch swimmers"}
+    ],
+    "strength": [
+      {"name": "Pull-Ups", "description": "Overhand grip, pull chin above bar. Fundamental for swim pulling strength.", "duration_or_reps": "3 sets of 8", "difficulty": "intermediate", "target_muscles": ["lats", "biceps", "forearms", "core"], "equipment_level": "standard", "equipment_needed": ["pull-up bar"], "locations": ["gym", "playground", "home"], "video_search_query": "pull ups swimming strength"},
+      {"name": "Band Pull-Aparts", "description": "Hold band at shoulder height, pull apart squeezing shoulder blades.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["rear deltoids", "rhomboids", "upper back"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym", "outdoor"], "video_search_query": "band pull aparts swimmers"},
+      {"name": "Flutter Kicks", "description": "Lie face down or on back, small rapid kicks from hips. Mimics swim kick.", "duration_or_reps": "3 sets of 30 seconds", "difficulty": "beginner", "target_muscles": ["hip flexors", "quads", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "flutter kicks dryland swimming"},
+      {"name": "Dumbbell Lat Pullover", "description": "Lie on bench, hold dumbbell overhead, lower behind head then pull back over chest.", "duration_or_reps": "3 sets of 12", "difficulty": "intermediate", "target_muscles": ["lats", "chest", "triceps"], "equipment_level": "standard", "equipment_needed": ["dumbbell", "bench"], "locations": ["gym", "home"], "video_search_query": "dumbbell pullover swimming"}
+    ],
+    "cooldown": [
+      {"name": "Child's Pose with Wide Knees", "description": "Kneel, spread knees wide, sit back and reach arms forward.", "duration_or_reps": "60 seconds", "difficulty": "beginner", "target_muscles": ["lats", "lower back", "hips"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "child pose wide knee stretch"},
+      {"name": "Thread the Needle", "description": "From all fours, reach one arm under body rotating thoracic spine.", "duration_or_reps": "8 each side", "difficulty": "beginner", "target_muscles": ["thoracic spine", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "thread the needle stretch"},
+      {"name": "Cobra Stretch", "description": "Lie face down, press up straightening arms, opening chest and stretching abs.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["abs", "hip flexors", "chest"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "cobra stretch swimming"}
+    ],
+    "cardio": [
+      {"name": "Jumping Jacks", "description": "Classic jumping jacks for full body cardio when you can't get to a pool.", "duration_or_reps": "3 sets of 30", "difficulty": "beginner", "target_muscles": ["full body", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "jumping jacks exercise"},
+      {"name": "Battle Ropes", "description": "Alternating waves with heavy ropes. Mimics arm endurance needed for swimming.", "duration_or_reps": "3 sets of 30 seconds", "difficulty": "intermediate", "target_muscles": ["shoulders", "arms", "core", "cardiovascular"], "equipment_level": "full_gym", "equipment_needed": ["battle ropes"], "locations": ["gym"], "video_search_query": "battle ropes swimmer dryland"},
+      {"name": "Rowing Machine", "description": "Full body cardio that mimics the pulling pattern of swimming.", "duration_or_reps": "10 minutes moderate pace", "difficulty": "intermediate", "target_muscles": ["back", "legs", "arms", "cardiovascular"], "equipment_level": "full_gym", "equipment_needed": ["rowing machine"], "locations": ["gym"], "video_search_query": "rowing machine swimming cross training"}
+    ],
+    "agility": [
+      {"name": "Reaction Start Drill", "description": "Stand on edge of step, on clap jump off into streamline position.", "duration_or_reps": "10 reps", "difficulty": "intermediate", "target_muscles": ["quads", "calves", "reaction time"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "swim start reaction drill dryland"},
+      {"name": "Flip Turn Tuck Jumps", "description": "Jump up tucking knees to chest, simulating the tuck of a flip turn.", "duration_or_reps": "3 sets of 8", "difficulty": "intermediate", "target_muscles": ["core", "quads", "hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "tuck jumps swimming dryland"}
+    ],
+    "injury_prevention": [
+      {"name": "YTWL Shoulder Series", "description": "Lie face down, raise arms in Y, T, W, L positions. Strengthens all rotator cuff muscles.", "duration_or_reps": "2 sets of 8 each position", "difficulty": "beginner", "target_muscles": ["rotator cuff", "scapular stabilizers", "rear deltoids"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "YTWL shoulder exercise swimmers"},
+      {"name": "Face Pulls with Band", "description": "Pull band toward face with elbows high, squeezing shoulder blades.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["rear deltoids", "rhomboids", "rotator cuff"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "face pulls band swimmer shoulder"},
+      {"name": "Prone Y Raise", "description": "Lie face down on bench, raise arms in Y shape with thumbs up.", "duration_or_reps": "3 sets of 10", "difficulty": "beginner", "target_muscles": ["lower traps", "scapular stabilizers"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "prone Y raise swimmer shoulder health"}
+    ]
+  },
+  "running": {
+    "warmup": [
+      {"name": "Walking Lunges with Twist", "description": "Lunge forward and rotate torso toward front knee.", "duration_or_reps": "10 each leg", "difficulty": "beginner", "target_muscles": ["quads", "glutes", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "walking lunge twist running warmup"},
+      {"name": "Leg Swings Forward/Back", "description": "Hold wall for balance, swing leg forward and back like a pendulum.", "duration_or_reps": "10 each leg", "difficulty": "beginner", "target_muscles": ["hip flexors", "hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "leg swings forward back running"},
+      {"name": "High Knees", "description": "Run in place driving knees above hip height.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["hip flexors", "quads", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "high knees running warmup"},
+      {"name": "Glute Activation Walk", "description": "Place band above knees, walk forward keeping knees pushed out.", "duration_or_reps": "2 sets of 15 yards", "difficulty": "beginner", "target_muscles": ["glutes", "hip abductors"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym", "outdoor"], "video_search_query": "banded glute activation walk runners"}
+    ],
+    "flexibility": [
+      {"name": "Standing Calf Stretch", "description": "Place hands on wall, step one foot back, push heel into ground.", "duration_or_reps": "30 seconds each leg", "difficulty": "beginner", "target_muscles": ["calves", "achilles"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "standing calf stretch runners"},
+      {"name": "Pigeon Pose", "description": "Deep hip opener — one leg folded in front, other extended behind.", "duration_or_reps": "45 seconds each side", "difficulty": "intermediate", "target_muscles": ["hip flexors", "glutes", "piriformis"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "pigeon pose runners hip flexibility"},
+      {"name": "IT Band Foam Roll", "description": "Lie on side with foam roller under outer thigh, roll slowly from hip to knee.", "duration_or_reps": "60 seconds each side", "difficulty": "beginner", "target_muscles": ["IT band", "outer quad"], "equipment_level": "minimal", "equipment_needed": ["foam roller"], "locations": ["home", "gym"], "video_search_query": "foam roll IT band runners"},
+      {"name": "Hip Flexor Stretch", "description": "Half kneel, push hips forward, raise same-side arm overhead and lean away.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["hip flexors", "quads", "psoas"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "hip flexor stretch runners"}
+    ],
+    "strength": [
+      {"name": "Single Leg Calf Raises", "description": "Stand on one foot on a step, raise and lower heel.", "duration_or_reps": "3 sets of 15 each leg", "difficulty": "beginner", "target_muscles": ["calves", "achilles"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground"], "video_search_query": "single leg calf raise runners"},
+      {"name": "Deadlifts", "description": "Hinge at hips, lower barbell to shins then stand. Builds posterior chain for running power.", "duration_or_reps": "3 sets of 8", "difficulty": "intermediate", "target_muscles": ["hamstrings", "glutes", "lower back"], "equipment_level": "full_gym", "equipment_needed": ["barbell"], "locations": ["gym"], "video_search_query": "deadlift for runners"},
+      {"name": "Step-Ups", "description": "Step onto elevated surface one leg at a time. Mimics hill running.", "duration_or_reps": "3 sets of 12 each leg", "difficulty": "beginner", "target_muscles": ["quads", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground", "outdoor"], "video_search_query": "step ups runners strength"},
+      {"name": "Glute Bridges", "description": "Lie on back, feet flat, drive hips up squeezing glutes.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["glutes", "hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "glute bridges runners"}
+    ],
+    "cooldown": [
+      {"name": "Seated Forward Fold", "description": "Sit with legs extended, reach toward toes.", "duration_or_reps": "45 seconds", "difficulty": "beginner", "target_muscles": ["hamstrings", "lower back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "seated forward fold stretch"},
+      {"name": "Reclined Butterfly", "description": "Lie on back with soles of feet together, let knees fall open.", "duration_or_reps": "60 seconds", "difficulty": "beginner", "target_muscles": ["groin", "inner thighs", "hips"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "reclined butterfly stretch"},
+      {"name": "Legs Up the Wall", "description": "Lie with legs straight up against a wall. Promotes recovery.", "duration_or_reps": "3 minutes", "difficulty": "beginner", "target_muscles": ["hamstrings", "lower back", "nervous system"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home"], "video_search_query": "legs up wall recovery runners"}
+    ],
+    "cardio": [
+      {"name": "Tempo Run", "description": "Run at comfortably hard pace — about 80-85% effort — for sustained period.", "duration_or_reps": "20 minutes", "difficulty": "intermediate", "target_muscles": ["cardiovascular", "legs"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor"], "video_search_query": "tempo run training"},
+      {"name": "Hill Repeats", "description": "Sprint uphill for 30-60 seconds, jog down to recover. Repeat.", "duration_or_reps": "6-8 repeats", "difficulty": "advanced", "target_muscles": ["quads", "glutes", "calves", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor"], "video_search_query": "hill repeats running training"},
+      {"name": "Treadmill Intervals", "description": "Alternate between fast and recovery pace on treadmill.", "duration_or_reps": "8 rounds of 1 min fast / 1 min easy", "difficulty": "intermediate", "target_muscles": ["cardiovascular", "legs"], "equipment_level": "full_gym", "equipment_needed": ["treadmill"], "locations": ["gym"], "video_search_query": "treadmill interval training"}
+    ],
+    "agility": [
+      {"name": "Trail Running Drills", "description": "Practice quick foot placement over uneven terrain or obstacle course.", "duration_or_reps": "10 minutes", "difficulty": "intermediate", "target_muscles": ["ankles", "proprioception", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor"], "video_search_query": "trail running foot drills"},
+      {"name": "Strides", "description": "Gradual acceleration to near sprint over 100m, focusing on form.", "duration_or_reps": "4-6 strides", "difficulty": "beginner", "target_muscles": ["quads", "hamstrings", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "playground"], "video_search_query": "running strides drill"}
+    ],
+    "injury_prevention": [
+      {"name": "Eccentric Calf Drops", "description": "Stand on one foot on step, slowly lower heel below step level over 3 seconds.", "duration_or_reps": "3 sets of 15 each leg", "difficulty": "beginner", "target_muscles": ["calves", "achilles tendon"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground"], "video_search_query": "eccentric calf drops achilles runners"},
+      {"name": "Banded Side Steps", "description": "Band around ankles, walk sideways maintaining tension. Prevents IT band syndrome.", "duration_or_reps": "3 sets of 15 each direction", "difficulty": "beginner", "target_muscles": ["hip abductors", "glutes"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "banded side steps runners knee prevention"},
+      {"name": "Toe Yoga", "description": "Lift big toe while pressing other toes down, then reverse. Builds foot intrinsic muscles.", "duration_or_reps": "2 sets of 10 each", "difficulty": "beginner", "target_muscles": ["foot intrinsics", "arch"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "toe yoga foot strength runners"}
+    ]
+  },
+  "cycling": {
+    "warmup": [
+      {"name": "Leg Swings", "description": "Swing legs forward/back and side to side to open hips.", "duration_or_reps": "10 each direction per leg", "difficulty": "beginner", "target_muscles": ["hip flexors", "hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "leg swings cycling warmup"},
+      {"name": "Bodyweight Squats", "description": "Controlled squats to warm up quads and glutes before riding.", "duration_or_reps": "15 reps", "difficulty": "beginner", "target_muscles": ["quads", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "bodyweight squats warmup"}
+    ],
+    "flexibility": [
+      {"name": "Hip Flexor Lunge Stretch", "description": "Deep lunge position, push hips forward. Counters cycling hip tightness.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["hip flexors", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "hip flexor stretch cyclist"},
+      {"name": "Figure 4 Glute Stretch", "description": "Lie on back, cross ankle over knee, pull toward chest.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["glutes", "piriformis"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "figure 4 stretch cyclist"},
+      {"name": "Thoracic Extension on Roller", "description": "Foam roller under upper back, arms overhead, extend over roller.", "duration_or_reps": "10 extensions", "difficulty": "intermediate", "target_muscles": ["thoracic spine", "chest"], "equipment_level": "minimal", "equipment_needed": ["foam roller"], "locations": ["home", "gym"], "video_search_query": "thoracic extension foam roller cycling"}
+    ],
+    "strength": [
+      {"name": "Bulgarian Split Squat", "description": "Rear foot on bench, squat on front leg. Builds single-leg power for pedaling.", "duration_or_reps": "3 sets of 10 each leg", "difficulty": "intermediate", "target_muscles": ["quads", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground"], "video_search_query": "bulgarian split squat cycling"},
+      {"name": "Single Leg Deadlift", "description": "Stand on one leg, hinge forward. Builds hamstring and glute balance.", "duration_or_reps": "3 sets of 10 each leg", "difficulty": "intermediate", "target_muscles": ["hamstrings", "glutes", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "single leg deadlift cyclist"},
+      {"name": "Leg Press", "description": "Machine leg press focusing on pushing through heels.", "duration_or_reps": "3 sets of 12", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "hamstrings"], "equipment_level": "full_gym", "equipment_needed": ["leg press machine"], "locations": ["gym"], "video_search_query": "leg press cyclist"}
+    ],
+    "cooldown": [
+      {"name": "Quad Stretch", "description": "Stand on one leg, pull heel to glute.", "duration_or_reps": "30 seconds each", "difficulty": "beginner", "target_muscles": ["quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "quad stretch after cycling"},
+      {"name": "Hamstring Stretch", "description": "Foot on elevated surface, lean forward from hips.", "duration_or_reps": "30 seconds each leg", "difficulty": "beginner", "target_muscles": ["hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "hamstring stretch cyclists"}
+    ],
+    "cardio": [
+      {"name": "Spin Intervals", "description": "High resistance sprints on stationary bike alternating with easy spinning.", "duration_or_reps": "8 rounds of 30s hard / 30s easy", "difficulty": "intermediate", "target_muscles": ["quads", "cardiovascular"], "equipment_level": "full_gym", "equipment_needed": ["stationary bike"], "locations": ["gym"], "video_search_query": "spin intervals cycling training"}
+    ],
+    "agility": [
+      {"name": "Cone Weave on Bike", "description": "Set cones and practice weaving through at low speed. Builds bike handling.", "duration_or_reps": "5 minutes", "difficulty": "intermediate", "target_muscles": ["core", "balance"], "equipment_level": "minimal", "equipment_needed": ["cones", "bicycle"], "locations": ["outdoor", "playground"], "video_search_query": "cone weave cycling skills"}
+    ],
+    "injury_prevention": [
+      {"name": "IT Band Foam Roll", "description": "Roll outer thigh on foam roller to prevent knee pain.", "duration_or_reps": "60 seconds each side", "difficulty": "beginner", "target_muscles": ["IT band"], "equipment_level": "minimal", "equipment_needed": ["foam roller"], "locations": ["home", "gym"], "video_search_query": "IT band foam roll cyclist"},
+      {"name": "Glute Bridges", "description": "Activate glutes to prevent over-reliance on quads.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["glutes", "hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "glute bridges cyclist knee prevention"}
+    ]
+  },
+  "cricket": {
+    "warmup": [
+      {"name": "Shoulder Rotations", "description": "Rotate arms in circles, mimicking bowling action warm up.", "duration_or_reps": "15 each direction", "difficulty": "beginner", "target_muscles": ["shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "home"], "video_search_query": "shoulder rotation cricket warmup"},
+      {"name": "Side Arm Throws Shadow", "description": "Mimic bowling action without ball, focusing on rotation.", "duration_or_reps": "10 each arm", "difficulty": "beginner", "target_muscles": ["shoulders", "core", "back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym"], "video_search_query": "cricket bowling action warmup"}
+    ],
+    "flexibility": [
+      {"name": "Trunk Rotation Stretch", "description": "Seated with legs crossed, rotate torso and hold.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["obliques", "thoracic spine"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "trunk rotation stretch cricket"},
+      {"name": "Hamstring Doorway Stretch", "description": "Lie in doorway, one leg up against frame, other flat on floor.", "duration_or_reps": "30 seconds each leg", "difficulty": "beginner", "target_muscles": ["hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home"], "video_search_query": "doorway hamstring stretch"}
+    ],
+    "strength": [
+      {"name": "Rotational Medicine Ball Slams", "description": "Rotate and slam medicine ball to the ground. Builds bowling and batting power.", "duration_or_reps": "3 sets of 10 each side", "difficulty": "intermediate", "target_muscles": ["core", "shoulders", "lats"], "equipment_level": "standard", "equipment_needed": ["medicine ball"], "locations": ["gym", "outdoor"], "video_search_query": "medicine ball slam rotation cricket"},
+      {"name": "Single Arm Dumbbell Row", "description": "One knee on bench, row dumbbell to hip. Builds back strength for bowling.", "duration_or_reps": "3 sets of 10 each arm", "difficulty": "intermediate", "target_muscles": ["lats", "rhomboids", "biceps"], "equipment_level": "standard", "equipment_needed": ["dumbbell", "bench"], "locations": ["gym", "home"], "video_search_query": "single arm row cricket strength"}
+    ],
+    "cooldown": [
+      {"name": "Shoulder Cross Body Stretch", "description": "Pull arm across body at shoulder height.", "duration_or_reps": "20 seconds each arm", "difficulty": "beginner", "target_muscles": ["shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "shoulder stretch cooldown"}
+    ],
+    "cardio": [
+      {"name": "Shuttle Runs", "description": "Sprint between two creases mimicking running between wickets.", "duration_or_reps": "8 sets", "difficulty": "intermediate", "target_muscles": ["legs", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "playground"], "video_search_query": "shuttle runs cricket fitness"}
+    ],
+    "agility": [
+      {"name": "Reaction Catches", "description": "Partner throws ball at varying heights and angles, catch with one hand.", "duration_or_reps": "3 sets of 10", "difficulty": "intermediate", "target_muscles": ["hand-eye coordination", "reaction time"], "equipment_level": "minimal", "equipment_needed": ["cricket ball or tennis ball"], "locations": ["outdoor", "playground"], "video_search_query": "reaction catching drill cricket"}
+    ],
+    "injury_prevention": [
+      {"name": "Shoulder Internal Rotation Stretch", "description": "Hold stick behind back, gently pull to stretch shoulder.", "duration_or_reps": "30 seconds each arm", "difficulty": "beginner", "target_muscles": ["internal rotators", "shoulder"], "equipment_level": "minimal", "equipment_needed": ["stick or towel"], "locations": ["home", "gym"], "video_search_query": "shoulder internal rotation stretch bowlers"}
+    ]
+  },
+  "badminton": {
+    "warmup": [
+      {"name": "Wrist Flicks", "description": "Rapid wrist flicking motion mimicking racket movements.", "duration_or_reps": "20 each direction", "difficulty": "beginner", "target_muscles": ["forearms", "wrists"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "wrist flicks badminton warmup"},
+      {"name": "Lunges with Racket Reach", "description": "Deep lunge forward mimicking shuttle retrieval position.", "duration_or_reps": "10 each leg", "difficulty": "beginner", "target_muscles": ["quads", "glutes", "groin"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "badminton lunge warmup"}
+    ],
+    "flexibility": [
+      {"name": "Wrist Flexor/Extensor Stretch", "description": "Extend arm, pull hand up then down to stretch wrist.", "duration_or_reps": "20 seconds each direction per wrist", "difficulty": "beginner", "target_muscles": ["forearms", "wrists"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "wrist stretch badminton"},
+      {"name": "Shoulder Stretch Behind Back", "description": "One arm overhead, one behind back, try to link fingers. Use towel if needed.", "duration_or_reps": "20 seconds each side", "difficulty": "intermediate", "target_muscles": ["shoulders", "triceps"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "shoulder stretch behind back badminton"}
+    ],
+    "strength": [
+      {"name": "Forearm Wrist Curls", "description": "Sit with forearm on thigh, curl light weight using wrist.", "duration_or_reps": "3 sets of 15 each arm", "difficulty": "beginner", "target_muscles": ["forearms"], "equipment_level": "standard", "equipment_needed": ["dumbbell"], "locations": ["home", "gym"], "video_search_query": "wrist curls badminton forearm"},
+      {"name": "Split Squat Jumps", "description": "Lunge position, jump and switch legs in air.", "duration_or_reps": "3 sets of 8 each leg", "difficulty": "advanced", "target_muscles": ["quads", "glutes", "calves"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "split squat jumps badminton"}
+    ],
+    "cooldown": [
+      {"name": "Wrist Circles Slow", "description": "Gentle slow circles with wrists to cool down forearms.", "duration_or_reps": "15 each direction", "difficulty": "beginner", "target_muscles": ["wrists", "forearms"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "wrist circles cooldown"}
+    ],
+    "cardio": [
+      {"name": "Shadow Badminton", "description": "Move around court without shuttle, practicing all shot footwork patterns.", "duration_or_reps": "5 minutes", "difficulty": "intermediate", "target_muscles": ["legs", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym"], "video_search_query": "shadow badminton footwork"}
+    ],
+    "agility": [
+      {"name": "6 Corner Footwork", "description": "Move to all 6 corners of badminton court and back to center.", "duration_or_reps": "3 sets", "difficulty": "intermediate", "target_muscles": ["legs", "agility"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym"], "video_search_query": "badminton 6 corner footwork drill"}
+    ],
+    "injury_prevention": [
+      {"name": "Eccentric Wrist Curls", "description": "Slowly lower weight focusing on the negative. Prevents wrist injuries.", "duration_or_reps": "3 sets of 12", "difficulty": "beginner", "target_muscles": ["forearms", "wrists"], "equipment_level": "standard", "equipment_needed": ["light dumbbell"], "locations": ["home", "gym"], "video_search_query": "eccentric wrist curl injury prevention"}
+    ]
+  },
+  "volleyball": {
+    "warmup": [
+      {"name": "Jumping Jacks", "description": "Full body warm up to raise heart rate.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["full body"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "jumping jacks warmup"},
+      {"name": "Shoulder Rotations with Band", "description": "Rotate arms overhead with band for shoulder prep.", "duration_or_reps": "10 each direction", "difficulty": "beginner", "target_muscles": ["shoulders", "rotator cuff"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym", "outdoor"], "video_search_query": "shoulder warmup band volleyball"}
+    ],
+    "flexibility": [
+      {"name": "Shoulder Sleeper Stretch", "description": "Lie on side, push forearm toward floor for posterior shoulder.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["posterior shoulder"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "sleeper stretch volleyball"},
+      {"name": "Hip Flexor Stretch", "description": "Half kneel, push hips forward.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "hip flexor stretch volleyball"}
+    ],
+    "strength": [
+      {"name": "Depth Jumps", "description": "Step off box, land and immediately jump as high as possible.", "duration_or_reps": "3 sets of 6", "difficulty": "advanced", "target_muscles": ["quads", "calves", "glutes"], "equipment_level": "standard", "equipment_needed": ["plyo box"], "locations": ["gym"], "video_search_query": "depth jumps volleyball vertical"},
+      {"name": "Dumbbell Shoulder Press", "description": "Press dumbbells overhead from shoulder height.", "duration_or_reps": "3 sets of 10", "difficulty": "intermediate", "target_muscles": ["shoulders", "triceps"], "equipment_level": "standard", "equipment_needed": ["dumbbells"], "locations": ["home", "gym"], "video_search_query": "shoulder press volleyball"}
+    ],
+    "cooldown": [
+      {"name": "Shoulder Cross Body Stretch", "description": "Pull arm across body.", "duration_or_reps": "20 seconds each", "difficulty": "beginner", "target_muscles": ["shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "shoulder stretch cooldown volleyball"}
+    ],
+    "cardio": [
+      {"name": "Approach Jump Drills", "description": "Practice 3-step approach and jump continuously.", "duration_or_reps": "3 sets of 8", "difficulty": "intermediate", "target_muscles": ["legs", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym"], "video_search_query": "volleyball approach jump drill"}
+    ],
+    "agility": [
+      {"name": "Lateral Shuffle Block Jumps", "description": "Shuffle along net, jump to block at intervals.", "duration_or_reps": "3 sets", "difficulty": "intermediate", "target_muscles": ["legs", "shoulders", "agility"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym"], "video_search_query": "volleyball block shuffle drill"}
+    ],
+    "injury_prevention": [
+      {"name": "Finger Extension with Band", "description": "Wrap rubber band around fingers, spread against resistance.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["finger extensors", "forearms"], "equipment_level": "minimal", "equipment_needed": ["rubber band"], "locations": ["home", "gym"], "video_search_query": "finger extension band volleyball"}
+    ]
+  },
+  "table_tennis": {
+    "warmup": [
+      {"name": "Wrist Rotations", "description": "Rotate wrists in circles to prepare for paddle control.", "duration_or_reps": "15 each direction", "difficulty": "beginner", "target_muscles": ["wrists", "forearms"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "wrist rotation warmup table tennis"}
+    ],
+    "flexibility": [
+      {"name": "Forearm Stretch", "description": "Extend arm, pull fingers back to stretch forearm.", "duration_or_reps": "20 seconds each arm", "difficulty": "beginner", "target_muscles": ["forearms"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "forearm stretch table tennis"}
+    ],
+    "strength": [
+      {"name": "Wrist Curls", "description": "Curl light weight with wrist to build paddle control strength.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["forearms", "wrists"], "equipment_level": "standard", "equipment_needed": ["dumbbell"], "locations": ["home", "gym"], "video_search_query": "wrist curls table tennis"}
+    ],
+    "cooldown": [
+      {"name": "Wrist and Forearm Stretch", "description": "Gently stretch wrists in all directions.", "duration_or_reps": "30 seconds total", "difficulty": "beginner", "target_muscles": ["wrists", "forearms"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "wrist stretch cooldown"}
+    ],
+    "cardio": [
+      {"name": "Multiball Footwork Drill", "description": "Partner feeds rapid balls, practice moving and returning.", "duration_or_reps": "3 sets of 2 minutes", "difficulty": "intermediate", "target_muscles": ["legs", "cardiovascular", "forearms"], "equipment_level": "minimal", "equipment_needed": ["table tennis table", "balls"], "locations": ["gym"], "video_search_query": "multiball drill table tennis"}
+    ],
+    "agility": [
+      {"name": "Falkenberg Footwork", "description": "Classic table tennis footwork: forehand from backhand corner, then pivot.", "duration_or_reps": "3 sets of 1 minute", "difficulty": "advanced", "target_muscles": ["legs", "core", "agility"], "equipment_level": "minimal", "equipment_needed": ["table tennis table"], "locations": ["gym"], "video_search_query": "falkenberg footwork drill table tennis"}
+    ],
+    "injury_prevention": [
+      {"name": "Finger Flexor Stretch", "description": "Gently pull fingers back one at a time.", "duration_or_reps": "10 seconds each finger", "difficulty": "beginner", "target_muscles": ["finger flexors", "forearms"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "finger stretch table tennis"}
+    ]
+  },
+  "boxing": {
+    "warmup": [
+      {"name": "Shadow Boxing", "description": "Throw combinations in the air focusing on form and footwork.", "duration_or_reps": "3 rounds of 2 minutes", "difficulty": "beginner", "target_muscles": ["shoulders", "core", "legs"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "shadow boxing warmup"},
+      {"name": "Jump Rope", "description": "Standard two-foot bounce. Essential boxing warm up.", "duration_or_reps": "3 minutes", "difficulty": "beginner", "target_muscles": ["calves", "shoulders", "cardiovascular"], "equipment_level": "minimal", "equipment_needed": ["jump rope"], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "jump rope boxing warmup"}
+    ],
+    "flexibility": [
+      {"name": "Hip Opener Stretch", "description": "Deep squat position, use elbows to push knees apart.", "duration_or_reps": "30 seconds", "difficulty": "intermediate", "target_muscles": ["hips", "groin", "ankles"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "deep squat hip stretch boxing"},
+      {"name": "Shoulder Dislocates", "description": "Hold band wide overhead, rotate all the way behind back and return.", "duration_or_reps": "10 reps", "difficulty": "intermediate", "target_muscles": ["shoulders", "chest"], "equipment_level": "minimal", "equipment_needed": ["resistance band or stick"], "locations": ["home", "gym", "outdoor"], "video_search_query": "shoulder dislocate stretch boxing"}
+    ],
+    "strength": [
+      {"name": "Heavy Bag Rounds", "description": "Strike heavy bag with combinations for 3 minute rounds.", "duration_or_reps": "3 rounds, 1 min rest", "difficulty": "intermediate", "target_muscles": ["shoulders", "arms", "core", "cardiovascular"], "equipment_level": "standard", "equipment_needed": ["heavy bag", "hand wraps"], "locations": ["gym"], "video_search_query": "heavy bag workout boxing"},
+      {"name": "Push-Ups", "description": "Standard and explosive push-ups to build punching power.", "duration_or_reps": "3 sets of 20", "difficulty": "beginner", "target_muscles": ["chest", "triceps", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "push ups boxing strength"}
+    ],
+    "cooldown": [
+      {"name": "Shoulder Rolls", "description": "Roll shoulders forward and backward slowly.", "duration_or_reps": "10 each direction", "difficulty": "beginner", "target_muscles": ["shoulders", "trapezius"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "shoulder rolls cooldown"}
+    ],
+    "cardio": [
+      {"name": "Speed Bag", "description": "Rapid rhythmic hitting of speed bag. Builds shoulder endurance.", "duration_or_reps": "3 rounds of 2 minutes", "difficulty": "intermediate", "target_muscles": ["shoulders", "arms", "cardiovascular"], "equipment_level": "standard", "equipment_needed": ["speed bag"], "locations": ["gym"], "video_search_query": "speed bag workout boxing"}
+    ],
+    "agility": [
+      {"name": "Slip Line Drill", "description": "String a rope at head height, practice bobbing and weaving underneath.", "duration_or_reps": "3 sets of 1 minute", "difficulty": "intermediate", "target_muscles": ["core", "legs", "reaction"], "equipment_level": "minimal", "equipment_needed": ["rope or string"], "locations": ["gym", "outdoor"], "video_search_query": "slip line drill boxing"}
+    ],
+    "injury_prevention": [
+      {"name": "Wrist Strengthening with Rice Bucket", "description": "Dig hand into bucket of rice, open and close fist.", "duration_or_reps": "2 sets of 1 minute each hand", "difficulty": "beginner", "target_muscles": ["wrists", "forearms", "fingers"], "equipment_level": "minimal", "equipment_needed": ["bucket of rice"], "locations": ["home", "gym"], "video_search_query": "rice bucket wrist exercise boxing"}
+    ]
+  },
+  "martial_arts": {
+    "warmup": [
+      {"name": "Joint Rotations Full Body", "description": "Rotate every joint from neck to ankles in circles.", "duration_or_reps": "10 each joint", "difficulty": "beginner", "target_muscles": ["full body joints"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "joint rotations martial arts warmup"},
+      {"name": "Guard Position Movement", "description": "Move in fighting stance: forward, back, left, right. Stay on balls of feet.", "duration_or_reps": "2 minutes", "difficulty": "beginner", "target_muscles": ["legs", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "stance movement martial arts warmup"}
+    ],
+    "flexibility": [
+      {"name": "Front Splits Progression", "description": "Progressively lower into front split with support.", "duration_or_reps": "45 seconds each side", "difficulty": "advanced", "target_muscles": ["hamstrings", "hip flexors", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "front splits progression martial arts"},
+      {"name": "Hip 90/90 Switches", "description": "Seated, both legs at 90 degrees, switch back and forth.", "duration_or_reps": "10 each side", "difficulty": "intermediate", "target_muscles": ["hips", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "90 90 hip switch martial arts"}
+    ],
+    "strength": [
+      {"name": "Sprawls", "description": "Drop hips back and down explosively, chest to floor, spring back up.", "duration_or_reps": "3 sets of 10", "difficulty": "intermediate", "target_muscles": ["full body", "hip flexors", "arms"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "sprawl drill martial arts"},
+      {"name": "Pull-Ups", "description": "Overhand grip pull-ups for grappling and clinch strength.", "duration_or_reps": "3 sets of 8", "difficulty": "intermediate", "target_muscles": ["lats", "biceps", "forearms"], "equipment_level": "standard", "equipment_needed": ["pull-up bar"], "locations": ["gym", "playground", "home"], "video_search_query": "pull ups martial arts"}
+    ],
+    "cooldown": [
+      {"name": "Butterfly Stretch", "description": "Sit with soles of feet together, press knees down.", "duration_or_reps": "45 seconds", "difficulty": "beginner", "target_muscles": ["adductors", "hips"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "butterfly stretch cooldown"}
+    ],
+    "cardio": [
+      {"name": "Burpee to Sprawl", "description": "Alternate between burpees and sprawls continuously.", "duration_or_reps": "3 sets of 1 minute", "difficulty": "advanced", "target_muscles": ["full body", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "burpee sprawl MMA conditioning"}
+    ],
+    "agility": [
+      {"name": "Reaction Pad Drills", "description": "Partner holds focus mitts, calls random combinations to strike.", "duration_or_reps": "3 rounds of 2 minutes", "difficulty": "intermediate", "target_muscles": ["reaction time", "arms", "core"], "equipment_level": "standard", "equipment_needed": ["focus mitts"], "locations": ["gym"], "video_search_query": "focus mitt drills martial arts"}
+    ],
+    "injury_prevention": [
+      {"name": "Neck Strengthening", "description": "Resistance against hand pressure in all directions. Prevents neck injuries.", "duration_or_reps": "10 seconds each direction, 3 sets", "difficulty": "beginner", "target_muscles": ["neck", "trapezius"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "neck strengthening martial arts"}
+    ]
+  },
+  "yoga": {
+    "warmup": [
+      {"name": "Cat-Cow Flow", "description": "On hands and knees, alternate arching and rounding spine with breath.", "duration_or_reps": "10 cycles", "difficulty": "beginner", "target_muscles": ["spine", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "cat cow yoga flow"},
+      {"name": "Sun Salutation A", "description": "Flowing sequence: forward fold, plank, chaturanga, upward dog, downward dog.", "duration_or_reps": "3 rounds", "difficulty": "beginner", "target_muscles": ["full body"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "sun salutation A"}
+    ],
+    "flexibility": [
+      {"name": "Downward Facing Dog", "description": "Inverted V position, press heels toward floor, push chest toward thighs.", "duration_or_reps": "5 breaths", "difficulty": "beginner", "target_muscles": ["hamstrings", "calves", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "downward dog yoga"},
+      {"name": "Pigeon Pose", "description": "Deep hip opener with one leg folded in front.", "duration_or_reps": "1 minute each side", "difficulty": "intermediate", "target_muscles": ["hips", "glutes", "piriformis"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "pigeon pose yoga"}
+    ],
+    "strength": [
+      {"name": "Warrior III", "description": "Balance on one leg, extend body horizontal. Arms forward.", "duration_or_reps": "5 breaths each side", "difficulty": "intermediate", "target_muscles": ["glutes", "hamstrings", "core", "balance"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "warrior 3 pose yoga"},
+      {"name": "Chaturanga Dandasana", "description": "Low plank hold with elbows at 90 degrees close to body.", "duration_or_reps": "5 breaths", "difficulty": "intermediate", "target_muscles": ["chest", "triceps", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "chaturanga proper form"}
+    ],
+    "cooldown": [
+      {"name": "Savasana", "description": "Lie on back completely relaxed with eyes closed. Final relaxation.", "duration_or_reps": "5 minutes", "difficulty": "beginner", "target_muscles": ["nervous system"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "savasana relaxation yoga"}
+    ],
+    "cardio": [
+      {"name": "Vinyasa Flow", "description": "Continuous flowing sequences linking breath to movement.", "duration_or_reps": "15 minutes", "difficulty": "intermediate", "target_muscles": ["full body", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "vinyasa flow yoga cardio"}
+    ],
+    "agility": [
+      {"name": "Crow Pose", "description": "Balance on hands with knees on backs of arms. Builds body awareness.", "duration_or_reps": "3 attempts, hold 10 seconds", "difficulty": "advanced", "target_muscles": ["core", "wrists", "shoulders", "balance"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "crow pose yoga balance"}
+    ],
+    "injury_prevention": [
+      {"name": "Wrist Warm Up Circles", "description": "Rotate wrists in all directions before bearing weight.", "duration_or_reps": "15 each direction", "difficulty": "beginner", "target_muscles": ["wrists"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "yoga wrist warmup"}
+    ]
+  },
+  "rock_climbing": {
+    "warmup": [
+      {"name": "Finger Flexor Warm Up", "description": "Open and close hands rapidly, then squeeze a stress ball.", "duration_or_reps": "2 minutes", "difficulty": "beginner", "target_muscles": ["fingers", "forearms"], "equipment_level": "minimal", "equipment_needed": ["stress ball"], "locations": ["home", "gym"], "video_search_query": "finger warmup rock climbing"}
+    ],
+    "flexibility": [
+      {"name": "Hip Opener Frog Stretch", "description": "On hands and knees, spread knees wide and sit hips back.", "duration_or_reps": "30 seconds", "difficulty": "intermediate", "target_muscles": ["hips", "groin"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "frog stretch climbing flexibility"}
+    ],
+    "strength": [
+      {"name": "Dead Hangs", "description": "Hang from bar with straight arms. Builds grip endurance.", "duration_or_reps": "3 sets of 30 seconds", "difficulty": "beginner", "target_muscles": ["forearms", "grip", "shoulders"], "equipment_level": "standard", "equipment_needed": ["pull-up bar"], "locations": ["gym", "playground", "home"], "video_search_query": "dead hang climbing grip"},
+      {"name": "Hangboard Repeaters", "description": "Hang from fingerboard edge for 7 seconds, rest 3, repeat.", "duration_or_reps": "6 reps, 3 sets", "difficulty": "advanced", "target_muscles": ["fingers", "forearms"], "equipment_level": "standard", "equipment_needed": ["hangboard"], "locations": ["home", "gym"], "video_search_query": "hangboard repeaters climbing"}
+    ],
+    "cooldown": [
+      {"name": "Finger Extensor Stretch", "description": "Wrap rubber band around fingers and spread open.", "duration_or_reps": "15 reps, 2 sets", "difficulty": "beginner", "target_muscles": ["finger extensors"], "equipment_level": "minimal", "equipment_needed": ["rubber band"], "locations": ["home", "gym"], "video_search_query": "finger extensor stretch climbing"}
+    ],
+    "cardio": [
+      {"name": "Circuit Climbing", "description": "Climb easy routes continuously without resting for cardio endurance.", "duration_or_reps": "15 minutes", "difficulty": "intermediate", "target_muscles": ["full body", "cardiovascular"], "equipment_level": "full_gym", "equipment_needed": ["climbing wall"], "locations": ["gym"], "video_search_query": "circuit climbing cardio training"}
+    ],
+    "agility": [
+      {"name": "Dyno Practice", "description": "Practice dynamic moves jumping between holds.", "duration_or_reps": "5 attempts", "difficulty": "advanced", "target_muscles": ["full body", "power", "coordination"], "equipment_level": "full_gym", "equipment_needed": ["climbing wall"], "locations": ["gym"], "video_search_query": "dyno practice climbing"}
+    ],
+    "injury_prevention": [
+      {"name": "Rice Bucket Finger Work", "description": "Dig fingers into rice, open and close. Prevents finger pulley injuries.", "duration_or_reps": "2 sets of 1 minute", "difficulty": "beginner", "target_muscles": ["fingers", "forearms"], "equipment_level": "minimal", "equipment_needed": ["bucket of rice"], "locations": ["home"], "video_search_query": "rice bucket finger climbers"}
+    ]
+  },
+  "rowing": {
+    "warmup": [
+      {"name": "Arm Swings", "description": "Cross arms across chest alternating, warming up shoulders and back.", "duration_or_reps": "20 reps", "difficulty": "beginner", "target_muscles": ["shoulders", "chest"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "arm swings warmup rowing"}
+    ],
+    "flexibility": [
+      {"name": "Seated Hamstring Stretch", "description": "Sit with legs extended, reach for toes.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "hamstring stretch rowing"}
+    ],
+    "strength": [
+      {"name": "Bent Over Barbell Row", "description": "Bend at hips, pull barbell to lower chest. Mimics rowing stroke.", "duration_or_reps": "3 sets of 10", "difficulty": "intermediate", "target_muscles": ["lats", "rhomboids", "biceps"], "equipment_level": "full_gym", "equipment_needed": ["barbell"], "locations": ["gym"], "video_search_query": "bent over row rowing strength"},
+      {"name": "Inverted Rows", "description": "Hang under a bar, pull chest to bar. Bodyweight rowing alternative.", "duration_or_reps": "3 sets of 12", "difficulty": "intermediate", "target_muscles": ["back", "biceps", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["gym", "playground"], "video_search_query": "inverted rows bodyweight"}
+    ],
+    "cooldown": [
+      {"name": "Cat-Cow", "description": "Alternate arching and rounding spine on hands and knees.", "duration_or_reps": "10 cycles", "difficulty": "beginner", "target_muscles": ["spine", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "cat cow stretch"}
+    ],
+    "cardio": [
+      {"name": "Erg Intervals", "description": "500m hard, 1 minute easy on rowing machine.", "duration_or_reps": "6 intervals", "difficulty": "advanced", "target_muscles": ["full body", "cardiovascular"], "equipment_level": "full_gym", "equipment_needed": ["rowing machine"], "locations": ["gym"], "video_search_query": "rowing machine intervals 500m"}
+    ],
+    "agility": [
+      {"name": "Quick Catch Drills", "description": "Practice rapid catch and drive phases on erg at low resistance.", "duration_or_reps": "3 sets of 1 minute", "difficulty": "intermediate", "target_muscles": ["legs", "core", "timing"], "equipment_level": "full_gym", "equipment_needed": ["rowing machine"], "locations": ["gym"], "video_search_query": "quick catch drill rowing"}
+    ],
+    "injury_prevention": [
+      {"name": "Lower Back Extension", "description": "Lie face down, gently lift chest off floor using back muscles.", "duration_or_reps": "3 sets of 10", "difficulty": "beginner", "target_muscles": ["lower back", "erector spinae"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "back extension rowing injury prevention"}
+    ]
+  },
+  "golf": {
+    "warmup": [
+      {"name": "Trunk Rotations", "description": "Hold club across shoulders, rotate torso left and right.", "duration_or_reps": "15 each side", "difficulty": "beginner", "target_muscles": ["obliques", "thoracic spine"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "trunk rotation golf warmup"}
+    ],
+    "flexibility": [
+      {"name": "Thoracic Spine Rotation", "description": "On hands and knees, rotate one arm upward opening chest.", "duration_or_reps": "10 each side", "difficulty": "beginner", "target_muscles": ["thoracic spine", "obliques"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "thoracic rotation golf flexibility"}
+    ],
+    "strength": [
+      {"name": "Cable Wood Chops", "description": "Rotate from high to low against cable resistance mimicking golf swing.", "duration_or_reps": "3 sets of 12 each side", "difficulty": "intermediate", "target_muscles": ["obliques", "core", "shoulders"], "equipment_level": "full_gym", "equipment_needed": ["cable machine"], "locations": ["gym"], "video_search_query": "cable wood chop golf"},
+      {"name": "Anti-Rotation Press", "description": "Hold band at chest, press forward resisting rotation.", "duration_or_reps": "3 sets of 10 each side", "difficulty": "intermediate", "target_muscles": ["core", "obliques"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "anti rotation press golf core"}
+    ],
+    "cooldown": [
+      {"name": "Standing Side Bend", "description": "Reach one arm overhead and lean to opposite side.", "duration_or_reps": "20 seconds each side", "difficulty": "beginner", "target_muscles": ["obliques", "lats"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "standing side bend stretch"}
+    ],
+    "cardio": [
+      {"name": "Walking the Course", "description": "Walk 18 holes instead of riding cart. 4-5 miles of walking.", "duration_or_reps": "4 hours", "difficulty": "beginner", "target_muscles": ["legs", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor"], "video_search_query": "walking golf course fitness"}
+    ],
+    "agility": [
+      {"name": "Balance Board Swings", "description": "Practice swing stance on balance board to improve stability.", "duration_or_reps": "3 sets of 10 swings", "difficulty": "intermediate", "target_muscles": ["core", "ankles", "balance"], "equipment_level": "standard", "equipment_needed": ["balance board"], "locations": ["home", "gym"], "video_search_query": "balance board golf swing"}
+    ],
+    "injury_prevention": [
+      {"name": "Wrist Ulnar/Radial Deviation", "description": "Hold light weight, tilt wrist side to side. Prevents golfer's elbow.", "duration_or_reps": "3 sets of 12", "difficulty": "beginner", "target_muscles": ["forearms", "wrists"], "equipment_level": "standard", "equipment_needed": ["dumbbell"], "locations": ["home", "gym"], "video_search_query": "wrist deviation golf injury prevention"}
+    ]
+  },
+  "baseball": {
+    "warmup": [
+      {"name": "Arm Circles Progressive", "description": "Small circles growing to large, forward and backward.", "duration_or_reps": "20 each direction", "difficulty": "beginner", "target_muscles": ["shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "arm circles baseball warmup"}
+    ],
+    "flexibility": [
+      {"name": "Sleeper Stretch", "description": "Lie on throwing side, push forearm toward floor.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["posterior shoulder"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "sleeper stretch baseball pitchers"}
+    ],
+    "strength": [
+      {"name": "Band Pull-Aparts", "description": "Hold band at shoulder height, pull apart for scapular strength.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["rear deltoids", "rhomboids"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym", "outdoor"], "video_search_query": "band pull aparts baseball"},
+      {"name": "Rotational Med Ball Throw", "description": "Side-facing wall, rotate and throw ball. Builds batting/throwing power.", "duration_or_reps": "3 sets of 10 each side", "difficulty": "intermediate", "target_muscles": ["core", "obliques"], "equipment_level": "standard", "equipment_needed": ["medicine ball"], "locations": ["gym", "outdoor"], "video_search_query": "rotational med ball throw baseball"}
+    ],
+    "cooldown": [
+      {"name": "Arm Cross Body Stretch", "description": "Pull throwing arm across body.", "duration_or_reps": "30 seconds each arm", "difficulty": "beginner", "target_muscles": ["shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "cross body stretch baseball"}
+    ],
+    "cardio": [
+      {"name": "Base Running Sprints", "description": "Sprint between bases simulating game situations.", "duration_or_reps": "6 sets", "difficulty": "intermediate", "target_muscles": ["legs", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor"], "video_search_query": "base running sprint drill baseball"}
+    ],
+    "agility": [
+      {"name": "Lateral First Step Drill", "description": "React to visual cue and take explosive first step laterally.", "duration_or_reps": "10 reps each side", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "reaction"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["outdoor", "gym", "playground"], "video_search_query": "lateral first step baseball agility"}
+    ],
+    "injury_prevention": [
+      {"name": "Thrower's Ten Program", "description": "10 exercises targeting rotator cuff and scapular stabilizers with band.", "duration_or_reps": "Full circuit", "difficulty": "beginner", "target_muscles": ["rotator cuff", "scapular stabilizers"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "throwers ten program baseball"}
+    ]
+  },
+  "hockey": {
+    "warmup": [
+      {"name": "Lateral Lunges", "description": "Wide side lunges to open up groin and hips for skating stance.", "duration_or_reps": "10 each side", "difficulty": "beginner", "target_muscles": ["adductors", "quads", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "lateral lunges hockey warmup"}
+    ],
+    "flexibility": [
+      {"name": "Groin Butterfly Stretch", "description": "Sit with soles together, lean forward from hips.", "duration_or_reps": "45 seconds", "difficulty": "beginner", "target_muscles": ["groin", "adductors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "groin stretch hockey"}
+    ],
+    "strength": [
+      {"name": "Lateral Sled Push", "description": "Push sled sideways to build skating power.", "duration_or_reps": "4 sets of 15 yards each side", "difficulty": "advanced", "target_muscles": ["quads", "glutes", "adductors"], "equipment_level": "full_gym", "equipment_needed": ["sled"], "locations": ["gym"], "video_search_query": "lateral sled push hockey"},
+      {"name": "Single Leg Lateral Hops", "description": "Hop side to side on one foot. Mimics skating stride.", "duration_or_reps": "3 sets of 10 each leg", "difficulty": "intermediate", "target_muscles": ["glutes", "quads", "ankles"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "single leg lateral hop hockey"}
+    ],
+    "cooldown": [
+      {"name": "Hip Flexor Stretch", "description": "Half kneel position, push hips forward.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "hip flexor stretch hockey"}
+    ],
+    "cardio": [
+      {"name": "Slide Board", "description": "Slide side to side on slide board mimicking skating stride.", "duration_or_reps": "3 sets of 1 minute", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "adductors", "cardiovascular"], "equipment_level": "standard", "equipment_needed": ["slide board"], "locations": ["gym", "home"], "video_search_query": "slide board hockey conditioning"}
+    ],
+    "agility": [
+      {"name": "Lateral Crossover Steps", "description": "Cross trailing foot over in front, then step behind. Mimics skating crossovers.", "duration_or_reps": "3 sets of 10 yards each direction", "difficulty": "intermediate", "target_muscles": ["hips", "quads", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["gym", "outdoor", "playground"], "video_search_query": "crossover steps hockey dryland"}
+    ],
+    "injury_prevention": [
+      {"name": "Groin Strengthening Squeeze", "description": "Squeeze ball or pillow between knees. Prevents groin strains.", "duration_or_reps": "3 sets of 10 second holds", "difficulty": "beginner", "target_muscles": ["adductors", "groin"], "equipment_level": "minimal", "equipment_needed": ["ball or pillow"], "locations": ["home", "gym"], "video_search_query": "adductor squeeze groin prevention hockey"}
+    ]
+  },
+  "gymnastics": {
+    "warmup": [
+      {"name": "Wrist Warm Up Series", "description": "Circles, push-ups on fingers, lean on hands in various positions.", "duration_or_reps": "2 minutes", "difficulty": "beginner", "target_muscles": ["wrists", "forearms"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "gymnastics wrist warmup"}
+    ],
+    "flexibility": [
+      {"name": "Pancake Stretch", "description": "Seated straddle, fold forward bringing chest to floor.", "duration_or_reps": "60 seconds", "difficulty": "advanced", "target_muscles": ["hamstrings", "adductors", "lower back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "pancake stretch gymnastics"},
+      {"name": "Bridge Push-Ups", "description": "Full bridge position, push up and lower controlled.", "duration_or_reps": "3 sets of 5", "difficulty": "advanced", "target_muscles": ["shoulders", "spine", "hip flexors", "quads"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "bridge push ups gymnastics"}
+    ],
+    "strength": [
+      {"name": "Hollow Body Hold", "description": "Lie on back, lift shoulders and legs, pressing lower back into floor.", "duration_or_reps": "3 sets of 30 seconds", "difficulty": "intermediate", "target_muscles": ["core", "hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "hollow body hold gymnastics"},
+      {"name": "L-Sit Hold", "description": "Support on parallettes or floor, lift legs parallel to ground.", "duration_or_reps": "3 sets of 15 seconds", "difficulty": "advanced", "target_muscles": ["core", "hip flexors", "triceps"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "playground"], "video_search_query": "L sit hold gymnastics"}
+    ],
+    "cooldown": [
+      {"name": "Splits Stretch", "description": "Gently lower into front splits with support.", "duration_or_reps": "45 seconds each side", "difficulty": "advanced", "target_muscles": ["hamstrings", "hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "splits stretch gymnastics cooldown"}
+    ],
+    "cardio": [
+      {"name": "Tumbling Passes", "description": "Continuous tumbling across floor mat.", "duration_or_reps": "5 passes", "difficulty": "advanced", "target_muscles": ["full body", "cardiovascular"], "equipment_level": "full_gym", "equipment_needed": ["tumbling mat"], "locations": ["gym"], "video_search_query": "gymnastics tumbling conditioning"}
+    ],
+    "agility": [
+      {"name": "Handstand Walk", "description": "Walk on hands for distance. Builds total body control.", "duration_or_reps": "3 sets of max distance", "difficulty": "advanced", "target_muscles": ["shoulders", "core", "wrists", "balance"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["gym", "outdoor"], "video_search_query": "handstand walk practice"}
+    ],
+    "injury_prevention": [
+      {"name": "Wrist Strengthening All Directions", "description": "Wrist curls, extensions, and radial/ulnar deviations with light weight.", "duration_or_reps": "2 sets of 12 each direction", "difficulty": "beginner", "target_muscles": ["wrists", "forearms"], "equipment_level": "standard", "equipment_needed": ["light dumbbell"], "locations": ["home", "gym"], "video_search_query": "wrist strengthening gymnastics"}
+    ]
+  },
+  "general_fitness": {
+    "warmup": [
+      {"name": "Jumping Jacks", "description": "Classic full body warm up exercise.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["full body"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "jumping jacks proper form"},
+      {"name": "Bodyweight Squats", "description": "Standard squat to warm up lower body.", "duration_or_reps": "15 reps", "difficulty": "beginner", "target_muscles": ["quads", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "bodyweight squat warmup"},
+      {"name": "Arm Circles", "description": "Small to large circles warming shoulders.", "duration_or_reps": "15 each direction", "difficulty": "beginner", "target_muscles": ["shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "arm circles warmup"}
+    ],
+    "flexibility": [
+      {"name": "Standing Toe Touch", "description": "Stand and reach toward toes, letting gravity pull you down.", "duration_or_reps": "30 seconds", "difficulty": "beginner", "target_muscles": ["hamstrings", "lower back"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "standing toe touch stretch"},
+      {"name": "Hip Flexor Stretch", "description": "Half kneel, push hips forward.", "duration_or_reps": "30 seconds each side", "difficulty": "beginner", "target_muscles": ["hip flexors"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor"], "video_search_query": "hip flexor stretch"},
+      {"name": "Full Body Foam Roll", "description": "Roll all major muscle groups on foam roller.", "duration_or_reps": "10 minutes", "difficulty": "beginner", "target_muscles": ["full body"], "equipment_level": "minimal", "equipment_needed": ["foam roller"], "locations": ["home", "gym"], "video_search_query": "full body foam rolling routine"}
+    ],
+    "strength": [
+      {"name": "Push-Ups", "description": "Standard push-ups for upper body strength.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["chest", "triceps", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "push ups proper form"},
+      {"name": "Bodyweight Squats", "description": "Squat to parallel or below with bodyweight.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["quads", "glutes"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "bodyweight squat form"},
+      {"name": "Pull-Ups or Inverted Rows", "description": "Pull-ups on bar, or inverted rows under a sturdy table/bar.", "duration_or_reps": "3 sets of 8", "difficulty": "intermediate", "target_muscles": ["lats", "biceps", "core"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["playground", "gym", "home"], "video_search_query": "pull ups or inverted rows"},
+      {"name": "Dumbbell Lunges", "description": "Hold dumbbells at sides, step forward into lunge.", "duration_or_reps": "3 sets of 10 each leg", "difficulty": "intermediate", "target_muscles": ["quads", "glutes", "hamstrings"], "equipment_level": "standard", "equipment_needed": ["dumbbells"], "locations": ["home", "gym"], "video_search_query": "dumbbell lunges"}
+    ],
+    "cooldown": [
+      {"name": "Child's Pose", "description": "Kneel and sit back, arms extended forward.", "duration_or_reps": "60 seconds", "difficulty": "beginner", "target_muscles": ["lower back", "shoulders"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "child pose stretch"},
+      {"name": "Full Body Stretch Sequence", "description": "Hit all major muscle groups: calves, quads, hamstrings, hips, back, shoulders.", "duration_or_reps": "5 minutes", "difficulty": "beginner", "target_muscles": ["full body"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "full body cooldown stretch routine"}
+    ],
+    "cardio": [
+      {"name": "Burpees", "description": "Full body cardio: squat, plank, push-up, jump.", "duration_or_reps": "3 sets of 10", "difficulty": "intermediate", "target_muscles": ["full body", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "burpees exercise"},
+      {"name": "Mountain Climbers", "description": "In plank, drive knees to chest alternately at speed.", "duration_or_reps": "3 sets of 30 seconds", "difficulty": "intermediate", "target_muscles": ["core", "shoulders", "cardiovascular"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "mountain climbers exercise"},
+      {"name": "Jump Rope", "description": "Standard jump rope for general cardio.", "duration_or_reps": "3 sets of 2 minutes", "difficulty": "beginner", "target_muscles": ["calves", "shoulders", "cardiovascular"], "equipment_level": "minimal", "equipment_needed": ["jump rope"], "locations": ["home", "gym", "outdoor", "playground"], "video_search_query": "jump rope workout"}
+    ],
+    "agility": [
+      {"name": "Ladder Drills", "description": "Various footwork patterns through agility ladder.", "duration_or_reps": "5 minutes", "difficulty": "intermediate", "target_muscles": ["calves", "ankles", "coordination"], "equipment_level": "minimal", "equipment_needed": ["agility ladder"], "locations": ["outdoor", "gym", "playground"], "video_search_query": "agility ladder drills"},
+      {"name": "Cone Shuffle", "description": "Set cones 5 yards apart, shuffle between them.", "duration_or_reps": "3 sets of 30 seconds", "difficulty": "beginner", "target_muscles": ["quads", "glutes", "calves"], "equipment_level": "minimal", "equipment_needed": ["cones"], "locations": ["outdoor", "gym", "playground"], "video_search_query": "cone shuffle agility"}
+    ],
+    "injury_prevention": [
+      {"name": "Glute Bridges", "description": "Lie on back, drive hips up activating glutes.", "duration_or_reps": "3 sets of 15", "difficulty": "beginner", "target_muscles": ["glutes", "hamstrings"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "glute bridges activation"},
+      {"name": "Dead Bug", "description": "Lie on back, extend opposite arm and leg while keeping core braced.", "duration_or_reps": "3 sets of 10 each side", "difficulty": "beginner", "target_muscles": ["core", "deep stabilizers"], "equipment_level": "no_equipment", "equipment_needed": [], "locations": ["home", "gym"], "video_search_query": "dead bug exercise core stability"},
+      {"name": "Banded Clamshells", "description": "Side-lying, open knees against band resistance.", "duration_or_reps": "3 sets of 15 each side", "difficulty": "beginner", "target_muscles": ["hip abductors", "glutes"], "equipment_level": "minimal", "equipment_needed": ["resistance band"], "locations": ["home", "gym"], "video_search_query": "banded clamshells hip stability"}
+    ]
+  }
+}
